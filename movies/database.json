@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Promare",
+    "year": "2019",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 27.16,
+        "gain": 9.518,
+        "q": 0.885,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005576504471305",
+              "-1.9984702371271021",
+              "0.9979180479709083"
+            ],
+            "a": [
+              "1.9984720549942483",
+              "-0.9984738805508928"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "promare_t04",
+    "language": "English",
+    "source": "Disc",
+    "digest": "3e3394f22a8bf851dddb5d36e594b0a693196042da0475c4c887208c43721021",
+    "created_at": 1798507714,
+    "updated_at": 1798507714
+  }
+]
