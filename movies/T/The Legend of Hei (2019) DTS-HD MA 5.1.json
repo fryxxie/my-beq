@@ -1,0 +1,90 @@
+{
+  "title": "The Legend of Hei",
+  "year": "2019",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 16.9,
+      "gain": -6.222,
+      "q": 3.4612,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.999883103613596",
+            "-1.9995416683298273",
+            "0.9996597878990281"
+          ],
+          "a": [
+            "1.9995416683298273",
+            "-0.9995428915126241"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 21.2,
+      "gain": 8.054,
+      "q": 0.9027,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000359761473799",
+            "-1.9987795454420156",
+            "0.9984228429322098"
+          ],
+          "a": [
+            "1.9987804698000242",
+            "-0.9987816800479999"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "罗小黑战记",
+  "sortTitle": "legend of hei",
+  "language": "Chinese",
+  "source": "Disc",
+  "overview": "When cat spirit Luo Xiaohei's home is deforested by humans, he must find a new one. He runs into a group of other spirit creatures who take him under their wing with dreams of reconquering the land they say is rightfully theirs. However, they run into a human known as Wuxian who separates Luo Xiaohei from the other spirits and the two go on a journey, with the cat spirit learning to control his abilities as well as forming his own thoughts on whether or not he should ally with the spirits or the humans.",
+  "rating": "PG",
+  "runtime": "102",
+  "collection": {
+    "id": 1444577,
+    "name": "The Legend of Hei Collection",
+    "poster_path": "/iyYCrdcQB1Sq4xBvdS1A8qAYTn7.jpg",
+    "backdrop_path": "/3Xd6oe4dDGuml5DiDpJLRDRD4By.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "theMovieDB": "620249",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Legend%20of%20Hei%20%282019%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Legend%20of%20Hei%20%282019%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "1f38b24e5170c78116479aa1e7ccb87a86acc8ca2c85e53be80ad88832c58732",
+  "created_at": 1798514087,
+  "updated_at": 1798514087
+}
