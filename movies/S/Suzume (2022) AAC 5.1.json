@@ -1,0 +1,84 @@
+{
+  "title": "Suzume",
+  "year": "2022",
+  "audioTypes": [
+    "AAC 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 13.8,
+      "gain": 3.273,
+      "q": 2.2255,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000769051056457",
+            "-1.9996630893339407",
+            "0.9995869998756377"
+          ],
+          "a": [
+            "1.9996630893339407",
+            "-0.9996639049812835"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 7.96,
+      "gain": 20.712,
+      "q": 0.7409,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0004445794553085",
+            "-1.9996121845956043",
+            "0.9991684991851373"
+          ],
+          "a": [
+            "1.999612590433951",
+            "-0.9996126728020989"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "すずめの戸締まり",
+  "sortTitle": "suzume",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Suzume, 17, lost her mother as a little girl. On her way to school, she meets a mysterious young man. But her curiosity unleashes a calamity that endangers the entire population of Japan, and so Suzume embarks on a journey to set things right.",
+  "rating": "PG",
+  "runtime": "122",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "theMovieDB": "916224",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Suzume%20%282022%29%20AAC%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Suzume%20%282022%29%20AAC%205.1%20heatmap.png"
+  ],
+  "digest": "4439ac961fd4f7f5a6b9e071c31c819614966f0e482d0d9ed8f2a5a326d74234",
+  "created_at": 1798511762,
+  "updated_at": 1798511762
+}
