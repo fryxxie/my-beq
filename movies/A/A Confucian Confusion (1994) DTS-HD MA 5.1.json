@@ -1,0 +1,40 @@
+{
+  "title": "A Confucian Confusion",
+  "year": "1994",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "altTitle": "獨立時代",
+  "sortTitle": "a confucian confusion",
+  "note": "Does not require BEQ",
+  "language": "Chinese",
+  "source": "Disc",
+  "overview": "Over the course of a few days, the paths of a group of young friends, lovers, and acquaintances in Taipei intersect, prompting them to arrive at realizations about their lives.",
+  "runtime": "129",
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "theMovieDB": "54233",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/A%20Confucian%20Confusion%20%281994%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/A%20Confucian%20Confusion%20%281994%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "5c1b0eea2809385deb92dc93bea82cef4371bfa61cf65aef7ff7c5b28c9611d6",
+  "created_at": 1798516505,
+  "updated_at": 1798516505
+}

@@ -1,5 +1,45 @@
 [
   {
+    "title": "A Confucian Confusion",
+    "year": "1994",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [],
+    "mv": "0",
+    "altTitle": "獨立時代",
+    "sortTitle": "a confucian confusion",
+    "note": "Does not require BEQ",
+    "language": "Chinese",
+    "source": "Disc",
+    "overview": "Over the course of a few days, the paths of a group of young friends, lovers, and acquaintances in Taipei intersect, prompting them to arrive at realizations about their lives.",
+    "runtime": "129",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      }
+    ],
+    "theMovieDB": "54233",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/A%20Confucian%20Confusion%20%281994%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/A%20Confucian%20Confusion%20%281994%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "5c1b0eea2809385deb92dc93bea82cef4371bfa61cf65aef7ff7c5b28c9611d6",
+    "created_at": 1798516505,
+    "updated_at": 1798516505
+  },
+  {
     "title": "Chicago",
     "year": "2002",
     "audioTypes": [
@@ -97,6 +137,111 @@
     "digest": "ea1403df87cb80115e91e750dbbe30eca19ed3a515037cc1f9e815a788097ead",
     "created_at": 1798516483,
     "updated_at": 1798516483
+  },
+  {
+    "title": "Fantasia 2000",
+    "year": "2000",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 22.57,
+        "gain": -0.738,
+        "q": 5.8768,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9999946146632167",
+              "-1.9997410910631872",
+              "0.9997485674987511"
+            ],
+            "a": [
+              "1.9997409983445082",
+              "-0.9997432748806468"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 34.16,
+        "gain": 0.758,
+        "q": 5.9403,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000083195242637",
+              "-1.999626815281183",
+              "0.9996237163864996"
+            ],
+            "a": [
+              "1.9996270334213218",
+              "-0.999631817770625"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 63.49,
+        "gain": 1.637,
+        "q": 1.8909,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001042863001883",
+              "-1.9978884322243713",
+              "0.9978030997755818"
+            ],
+            "a": [
+              "1.9978900600932017",
+              "-0.9979057582069397"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "fantasia 2000",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Blending lively music and brilliant animation, this sequel to the original 'Fantasia' restores 'The Sorcerer's Apprentice' and adds seven new shorts.",
+    "runtime": "74",
+    "collection": {
+      "id": 55427,
+      "name": "Fantasia Collection",
+      "poster_path": "/ldzKpOvGVl8NWQPdAYJEZpAvPIo.jpg",
+      "backdrop_path": "/p5EhtgmoodjHOfpvoy0HjSfmNXr.jpg"
+    },
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 10402,
+        "name": "Music"
+      }
+    ],
+    "theMovieDB": "49948",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "35723e26a044f3f30a34c94d958b8b0906ee6c113cdd53cb2451b0cb1e87d9c0",
+    "created_at": 1798516528,
+    "updated_at": 1798516528
   },
   {
     "title": "Futurama: Bender's Big Score",
@@ -856,6 +1001,77 @@
     "digest": "3e3394f22a8bf851dddb5d36e594b0a693196042da0475c4c887208c43721021",
     "created_at": 1798507714,
     "updated_at": 1798507714
+  },
+  {
+    "title": "Radio",
+    "year": "2003",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 10.17,
+        "gain": 22.157,
+        "q": 1.51,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000300895372396",
+              "-1.9997662074984308",
+              "0.999466898237157"
+            ],
+            "a": [
+              "1.9997669386877668",
+              "-0.9997670624202162"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 18.06,
+        "gain": 10.224,
+        "q": 1.4983,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000491470563237",
+              "-1.999560746010192",
+              "0.9990706723222038"
+            ],
+            "a": [
+              "1.999560746010192",
+              "-0.9995621428854408"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "radio",
+    "language": "English",
+    "source": "Disc",
+    "overview": "In the racially divided town of Anderson, South Carolina in 1976, football coach Harold Jones spots a mentally disabled African-American young man nicknamed Radio near his practice field and is inspired to befriend him. Soon, Radio is Jones' loyal assistant, and he becomes a student at T.L. Hanna High School. But things start to sour when Coach Jones begins taking guff from parents and fans who feel that his devotion to Radio is getting in the way of the team's quest for a championship.",
+    "rating": "PG",
+    "runtime": "109",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "theMovieDB": "13920",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "a3d496a5dc726349216699a68f188bbf397894b5516ffe0534e0ca53fdddff29",
+    "created_at": 1798516518,
+    "updated_at": 1798516518
   },
   {
     "title": "Suzume",

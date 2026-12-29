@@ -1,0 +1,71 @@
+{
+  "title": "Radio",
+  "year": "2003",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 10.17,
+      "gain": 22.157,
+      "q": 1.51,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000300895372396",
+            "-1.9997662074984308",
+            "0.999466898237157"
+          ],
+          "a": [
+            "1.9997669386877668",
+            "-0.9997670624202162"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 18.06,
+      "gain": 10.224,
+      "q": 1.4983,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000491470563237",
+            "-1.999560746010192",
+            "0.9990706723222038"
+          ],
+          "a": [
+            "1.999560746010192",
+            "-0.9995621428854408"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "radio",
+  "language": "English",
+  "source": "Disc",
+  "overview": "In the racially divided town of Anderson, South Carolina in 1976, football coach Harold Jones spots a mentally disabled African-American young man nicknamed Radio near his practice field and is inspired to befriend him. Soon, Radio is Jones' loyal assistant, and he becomes a student at T.L. Hanna High School. But things start to sour when Coach Jones begins taking guff from parents and fans who feel that his devotion to Radio is getting in the way of the team's quest for a championship.",
+  "rating": "PG",
+  "runtime": "109",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "13920",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "a3d496a5dc726349216699a68f188bbf397894b5516ffe0534e0ca53fdddff29",
+  "created_at": 1798516518,
+  "updated_at": 1798516518
+}

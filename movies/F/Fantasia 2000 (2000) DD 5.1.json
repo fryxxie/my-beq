@@ -1,0 +1,105 @@
+{
+  "title": "Fantasia 2000",
+  "year": "2000",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 22.57,
+      "gain": -0.738,
+      "q": 5.8768,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9999946146632167",
+            "-1.9997410910631872",
+            "0.9997485674987511"
+          ],
+          "a": [
+            "1.9997409983445082",
+            "-0.9997432748806468"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 34.16,
+      "gain": 0.758,
+      "q": 5.9403,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000083195242637",
+            "-1.999626815281183",
+            "0.9996237163864996"
+          ],
+          "a": [
+            "1.9996270334213218",
+            "-0.999631817770625"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 63.49,
+      "gain": 1.637,
+      "q": 1.8909,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001042863001883",
+            "-1.9978884322243713",
+            "0.9978030997755818"
+          ],
+          "a": [
+            "1.9978900600932017",
+            "-0.9979057582069397"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "fantasia 2000",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Blending lively music and brilliant animation, this sequel to the original 'Fantasia' restores 'The Sorcerer's Apprentice' and adds seven new shorts.",
+  "runtime": "74",
+  "collection": {
+    "id": 55427,
+    "name": "Fantasia Collection",
+    "poster_path": "/ldzKpOvGVl8NWQPdAYJEZpAvPIo.jpg",
+    "backdrop_path": "/p5EhtgmoodjHOfpvoy0HjSfmNXr.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    }
+  ],
+  "theMovieDB": "49948",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "35723e26a044f3f30a34c94d958b8b0906ee6c113cdd53cb2451b0cb1e87d9c0",
+  "created_at": 1798516528,
+  "updated_at": 1798516528
+}
