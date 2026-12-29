@@ -1,0 +1,56 @@
+{
+  "title": "Les Misérables",
+  "year": "2012",
+  "audioTypes": [
+    "DTS-HD MA 7.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 26.63,
+      "gain": 5.603,
+      "q": 1.2835,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000220314537603",
+            "-1.99884176894166",
+            "0.9986256460413845"
+          ],
+          "a": [
+            "1.9988427652388805",
+            "-0.9988449642817671"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "les misérables",
+  "language": "English",
+  "source": "Disc",
+  "overview": "An adaptation of the successful stage musical based on Victor Hugo's classic novel set in 19th-century France. Jean Valjean, a man imprisoned for stealing bread, must flee a relentless policeman named Javert. The pursuit consumes both men's lives, and soon Valjean finds himself in the midst of the student revolutions in France.",
+  "rating": "PG-13",
+  "runtime": "158",
+  "genres": [
+    {
+      "id": 36,
+      "name": "History"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "82695",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Les%20Mis%C3%A9rables%20%282012%29%20DTS-HD%20MA%207.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Les%20Mis%C3%A9rables%20%282012%29%20DTS-HD%20MA%207.1%20heatmap.png"
+  ],
+  "digest": "8569b1313351cb96b3067474f6a6d53f3f7ec3e5081b2b6a484f38e3f8bae01b",
+  "created_at": 1798513891,
+  "updated_at": 1798513891
+}
