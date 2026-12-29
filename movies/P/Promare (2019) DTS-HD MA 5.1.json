@@ -29,9 +29,33 @@
     }
   ],
   "mv": "0",
+  "altTitle": "プロメア",
   "sortTitle": "promare_t04",
   "language": "English",
   "source": "Disc",
+  "overview": "Galo and the Burning Rescue Fire Department face off against BURNISH, a group of mutants who are able to control and wield flames, and the fire disaster they have unleashed on Earth.",
+  "runtime": "111",
+  "collection": {
+    "id": 1420678,
+    "name": "Promare Collection",
+    "poster_path": "/du5uNQpfxcXn01BTZ4Zmo95wfN5.jpg",
+    "backdrop_path": null
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "theMovieDB": "553600",
   "digest": "3e3394f22a8bf851dddb5d36e594b0a693196042da0475c4c887208c43721021",
   "created_at": 1798507714,
   "updated_at": 1798507714
