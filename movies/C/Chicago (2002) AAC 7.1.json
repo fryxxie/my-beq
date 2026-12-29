@@ -1,0 +1,99 @@
+{
+  "title": "Chicago",
+  "year": "2002",
+  "audioTypes": [
+    "AAC 7.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 25.71,
+      "gain": 6.494,
+      "q": 0.2856,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0011055249426801",
+            "-1.9951214953507146",
+            "0.9940200753916467"
+          ],
+          "a": [
+            "1.9951225760323679",
+            "-0.9951245196526735"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 27.22,
+      "gain": 12.172,
+      "q": 3.731,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001719051650917",
+            "-1.9996596985704094",
+            "0.9994941881106164"
+          ],
+          "a": [
+            "1.999662108531891",
+            "-0.9996636833142265"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 38.16,
+      "gain": 7.773,
+      "q": 2.1527,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000536429511702",
+            "-1.9992523739763093",
+            "0.9987221799857511"
+          ],
+          "a": [
+            "1.9992523739763093",
+            "-0.9992586094974532"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "chicago",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago.",
+  "rating": "PG-13",
+  "runtime": "113",
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "1574",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/C/Chicago%20%282002%29%20AAC%207.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/C/Chicago%20%282002%29%20AAC%207.1%20heatmap.png"
+  ],
+  "digest": "ea1403df87cb80115e91e750dbbe30eca19ed3a515037cc1f9e815a788097ead",
+  "created_at": 1798516483,
+  "updated_at": 1798516483
+}
