@@ -22,6 +22,8 @@ jobs:
               r = json.loads(p.read_text(encoding='utf-8'))
               r['genres'] = [g['name'] if isinstance(g, dict) else g for g in r.get('genres', [])]
               r['mv'] = '0'
+              r['author'] = r.get('author') or 'fryxxie'
+              r['filterAuthor'] = r.get('filterAuthor') or r['author']
               out.append(r)
           pathlib.Path('out/database.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf-8')
           print(len(out), 'filters')
