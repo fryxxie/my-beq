@@ -1,0 +1,71 @@
+{
+  "title": "Life of Brian",
+  "year": "1979",
+  "audioTypes": [
+    "LPCM 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 19.9,
+      "gain": 20.301,
+      "q": 1.3425,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0006007617921047",
+            "-1.9994562942545169",
+            "0.9988609891747364"
+          ],
+          "a": [
+            "1.999458759067935",
+            "-0.9994592861534223"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 39.61,
+      "gain": 7.835,
+      "q": 1.1167,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.001082120190143",
+            "-1.9985156037807692",
+            "0.9974401995137998"
+          ],
+          "a": [
+            "1.9985156037807692",
+            "-0.9985223197039429"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "life of brian",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah. When he's not dodging his followers or being scolded by his shrill mother, the hapless Brian has to contend with the pompous Pontius Pilate and acronym-obsessed members of a separatist movement. Rife with Monty Python's signature absurdity, the tale finds Brian's life paralleling Biblical lore, albeit with many more laughs.",
+  "rating": "R",
+  "runtime": "94",
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "theMovieDB": "583",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1%20heatmap.png"
+  ],
+  "digest": "6af38cb7e705b089601f7c8ef79aa8454199a2cebc45b505e74b0ad94f2bca0a",
+  "created_at": 1798516627,
+  "updated_at": 1798516627
+}

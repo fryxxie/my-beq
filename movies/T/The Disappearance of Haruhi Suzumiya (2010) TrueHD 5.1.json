@@ -1,0 +1,84 @@
+{
+  "title": "The Disappearance of Haruhi Suzumiya",
+  "year": "2010",
+  "audioTypes": [
+    "TrueHD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 26.27,
+      "gain": 7.025,
+      "q": 0.7439,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0004706932326926",
+            "-1.9981104107263274",
+            "0.9976441428943132"
+          ],
+          "a": [
+            "1.9981116378904182",
+            "-0.9981136089629149"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 32.13,
+      "gain": 5.363,
+      "q": 5.024,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001312631919406",
+            "-1.9996882324067673",
+            "0.9995613907371012"
+          ],
+          "a": [
+            "1.9996882324067673",
+            "-0.9996926539290417"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "altTitle": "涼宮ハルヒの消失",
+  "sortTitle": "disappearance of haruhi suzumiya",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "A week before Christmas, Kyon wakes up in a world where the SOS Brigade doesn't exist. Mikuru and Yuki don't recognize him, and Haruhi and Itsuki seem to have vanished.",
+  "rating": "PG-13",
+  "runtime": "162",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "36865",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1%20heatmap.png"
+  ],
+  "digest": "29658985faf8b96966646775f3e20b4e3ad0733a6f19e597634efa29759efea3",
+  "created_at": 1798516559,
+  "updated_at": 1798516559
+}

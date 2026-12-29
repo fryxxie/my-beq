@@ -1,0 +1,94 @@
+{
+  "title": "Happiest Season",
+  "year": "2020",
+  "audioTypes": [
+    "DD+ 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 18.0,
+      "gain": 5.592,
+      "q": 2.2883,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001685716302526",
+            "-1.9996255451513716",
+            "0.9994583611751848"
+          ],
+          "a": [
+            "1.9996255451513716",
+            "-0.9996269328054374"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 15.28,
+      "gain": 12.911,
+      "q": 1.05,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0003624291788933",
+            "-1.999342093423264",
+            "0.9989817665526164"
+          ],
+          "a": [
+            "1.9993429068296467",
+            "-0.9993433823251276"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 36.29,
+      "gain": 4.687,
+      "q": 5.8768,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001103555753441",
+            "-1.9996858188449713",
+            "0.9995811038526897"
+          ],
+          "a": [
+            "1.9996858188449713",
+            "-0.9996914594280341"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "happiest season",
+  "language": "English",
+  "source": "Disc",
+  "overview": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
+  "rating": "PG-13",
+  "runtime": "102",
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "theMovieDB": "520172",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1%20heatmap.png"
+  ],
+  "digest": "e290b3fd961c8bdbaebd1747752d52213d6d168502ddc7e04602f5e368ac48f5",
+  "created_at": 1798516572,
+  "updated_at": 1798516572
+}

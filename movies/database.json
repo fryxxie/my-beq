@@ -410,6 +410,257 @@
     "updated_at": 1798514049
   },
   {
+    "title": "Happiest Season",
+    "year": "2020",
+    "audioTypes": [
+      "DD+ 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 18.0,
+        "gain": 5.592,
+        "q": 2.2883,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001685716302526",
+              "-1.9996255451513716",
+              "0.9994583611751848"
+            ],
+            "a": [
+              "1.9996255451513716",
+              "-0.9996269328054374"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 15.28,
+        "gain": 12.911,
+        "q": 1.05,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003624291788933",
+              "-1.999342093423264",
+              "0.9989817665526164"
+            ],
+            "a": [
+              "1.9993429068296467",
+              "-0.9993433823251276"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 36.29,
+        "gain": 4.687,
+        "q": 5.8768,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001103555753441",
+              "-1.9996858188449713",
+              "0.9995811038526897"
+            ],
+            "a": [
+              "1.9996858188449713",
+              "-0.9996914594280341"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "happiest season",
+    "language": "English",
+    "source": "Disc",
+    "overview": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
+    "rating": "PG-13",
+    "runtime": "102",
+    "genres": [
+      {
+        "id": 10749,
+        "name": "Romance"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ],
+    "theMovieDB": "520172",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1%20heatmap.png"
+    ],
+    "digest": "e290b3fd961c8bdbaebd1747752d52213d6d168502ddc7e04602f5e368ac48f5",
+    "created_at": 1798516572,
+    "updated_at": 1798516572
+  },
+  {
+    "title": "Home Alone 3",
+    "year": "1997",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 25.77,
+        "gain": 12.949,
+        "q": 1.7486,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0007872686383352",
+              "-1.9995395327334955",
+              "0.9987551082066827"
+            ],
+            "a": [
+              "1.9995395327334955",
+              "-0.9995423768450179"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 29.96,
+        "gain": 11.337,
+        "q": 1.2758,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005115333127883",
+              "-1.9988868633715289",
+              "0.9983827105485845"
+            ],
+            "a": [
+              "1.9988895531438686",
+              "-0.9988915540890329"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "home alone 3",
+    "language": "English",
+    "source": "Disc",
+    "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+    "rating": "PG",
+    "runtime": "102",
+    "collection": {
+      "id": 9888,
+      "name": "Home Alone Collection",
+      "poster_path": "/zYPsleQJo1n1rBPlecJBRb3iwSO.jpg",
+      "backdrop_path": "/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+    },
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      }
+    ],
+    "theMovieDB": "9714",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "69579de36f80c2fac9bdcbc6be55ee6a13d8b780ee1f3cce496abeff319d4a0a",
+    "created_at": 1798516616,
+    "updated_at": 1798516616
+  },
+  {
+    "title": "Home Sweet Home Alone",
+    "year": "2021",
+    "audioTypes": [
+      "DD+ Atmos"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 13.59,
+        "gain": 25.147,
+        "q": 0.4868,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0014411677021144",
+              "-1.9991126049445893",
+              "0.9976748003354079"
+            ],
+            "a": [
+              "1.9991141935176218",
+              "-0.9991143794644899"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 20.66,
+        "gain": 11.352,
+        "q": 2.0542,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002195132001515",
+              "-1.9995230961720234",
+              "0.9993070967541511"
+            ],
+            "a": [
+              "1.9995243775693694",
+              "-0.9995253285569563"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "home sweet home alone",
+    "language": "English",
+    "source": "Disc",
+    "overview": "After being left at home by himself for the holidays, 10-year-old Max Mercer must work to defend his home from a married couple who tries to steal back a valuable heirloom.",
+    "rating": "PG",
+    "runtime": "93",
+    "genres": [
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ],
+    "theMovieDB": "654974",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos%20heatmap.png"
+    ],
+    "digest": "f01836c2ae261fa0993bbcd6d665d7a238a302bdce333b9d6a6aac7790f85171",
+    "created_at": 1798516589,
+    "updated_at": 1798516589
+  },
+  {
     "title": "Les Misérables",
     "year": "2012",
     "audioTypes": [
@@ -464,6 +715,153 @@
     "digest": "8569b1313351cb96b3067474f6a6d53f3f7ec3e5081b2b6a484f38e3f8bae01b",
     "created_at": 1798513891,
     "updated_at": 1798513891
+  },
+  {
+    "title": "Life of Brian",
+    "year": "1979",
+    "audioTypes": [
+      "LPCM 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 19.9,
+        "gain": 20.301,
+        "q": 1.3425,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0006007617921047",
+              "-1.9994562942545169",
+              "0.9988609891747364"
+            ],
+            "a": [
+              "1.999458759067935",
+              "-0.9994592861534223"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 39.61,
+        "gain": 7.835,
+        "q": 1.1167,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.001082120190143",
+              "-1.9985156037807692",
+              "0.9974401995137998"
+            ],
+            "a": [
+              "1.9985156037807692",
+              "-0.9985223197039429"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "life of brian",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah. When he's not dodging his followers or being scolded by his shrill mother, the hapless Brian has to contend with the pompous Pontius Pilate and acronym-obsessed members of a separatist movement. Rife with Monty Python's signature absurdity, the tale finds Brian's life paralleling Biblical lore, albeit with many more laughs.",
+    "rating": "R",
+    "runtime": "94",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ],
+    "theMovieDB": "583",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1%20heatmap.png"
+    ],
+    "digest": "6af38cb7e705b089601f7c8ef79aa8454199a2cebc45b505e74b0ad94f2bca0a",
+    "created_at": 1798516627,
+    "updated_at": 1798516627
+  },
+  {
+    "title": "Look Back",
+    "year": "2024",
+    "audioTypes": [
+      "AAC 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 15.3,
+        "gain": 6.911,
+        "q": 0.4422,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0009241524455723",
+              "-1.9984788844062076",
+              "0.9975557339656199"
+            ],
+            "a": [
+              "1.9984788844062076",
+              "-0.9984798864111923"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 45.9,
+        "gain": 8.637,
+        "q": 1.4899,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005083639760783",
+              "-1.998418540906647",
+              "0.9979250030112997"
+            ],
+            "a": [
+              "1.9984232114487257",
+              "-0.9984286964452995"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ルックバック",
+    "sortTitle": "look back",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+    "rating": "NR",
+    "runtime": "58",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "theMovieDB": "1244492",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1%20heatmap.png"
+    ],
+    "digest": "afafd5b1b89fddcf8fe45edfb636a00712f60b43e3e0c5da923693b47e43711f",
+    "created_at": 1798516644,
+    "updated_at": 1798516644
   },
   {
     "title": "Love Live! Sunshine!! The School Idol Movie: Over the Rainbow",
@@ -1156,6 +1554,90 @@
     "digest": "4439ac961fd4f7f5a6b9e071c31c819614966f0e482d0d9ed8f2a5a326d74234",
     "created_at": 1798511762,
     "updated_at": 1798511762
+  },
+  {
+    "title": "The Disappearance of Haruhi Suzumiya",
+    "year": "2010",
+    "audioTypes": [
+      "TrueHD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 26.27,
+        "gain": 7.025,
+        "q": 0.7439,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0004706932326926",
+              "-1.9981104107263274",
+              "0.9976441428943132"
+            ],
+            "a": [
+              "1.9981116378904182",
+              "-0.9981136089629149"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 32.13,
+        "gain": 5.363,
+        "q": 5.024,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001312631919406",
+              "-1.9996882324067673",
+              "0.9995613907371012"
+            ],
+            "a": [
+              "1.9996882324067673",
+              "-0.9996926539290417"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "altTitle": "涼宮ハルヒの消失",
+    "sortTitle": "disappearance of haruhi suzumiya",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "A week before Christmas, Kyon wakes up in a world where the SOS Brigade doesn't exist. Mikuru and Yuki don't recognize him, and Haruhi and Itsuki seem to have vanished.",
+    "rating": "PG-13",
+    "runtime": "162",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 878,
+        "name": "Science Fiction"
+      },
+      {
+        "id": 9648,
+        "name": "Mystery"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "theMovieDB": "36865",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1%20heatmap.png"
+    ],
+    "digest": "29658985faf8b96966646775f3e20b4e3ad0733a6f19e597634efa29759efea3",
+    "created_at": 1798516559,
+    "updated_at": 1798516559
   },
   {
     "title": "The Legend of Hei",

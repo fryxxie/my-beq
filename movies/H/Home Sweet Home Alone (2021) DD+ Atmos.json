@@ -1,0 +1,76 @@
+{
+  "title": "Home Sweet Home Alone",
+  "year": "2021",
+  "audioTypes": [
+    "DD+ Atmos"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 13.59,
+      "gain": 25.147,
+      "q": 0.4868,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0014411677021144",
+            "-1.9991126049445893",
+            "0.9976748003354079"
+          ],
+          "a": [
+            "1.9991141935176218",
+            "-0.9991143794644899"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 20.66,
+      "gain": 11.352,
+      "q": 2.0542,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0002195132001515",
+            "-1.9995230961720234",
+            "0.9993070967541511"
+          ],
+          "a": [
+            "1.9995243775693694",
+            "-0.9995253285569563"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "home sweet home alone",
+  "language": "English",
+  "source": "Disc",
+  "overview": "After being left at home by himself for the holidays, 10-year-old Max Mercer must work to defend his home from a married couple who tries to steal back a valuable heirloom.",
+  "rating": "PG",
+  "runtime": "93",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "theMovieDB": "654974",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos%20heatmap.png"
+  ],
+  "digest": "f01836c2ae261fa0993bbcd6d665d7a238a302bdce333b9d6a6aac7790f85171",
+  "created_at": 1798516589,
+  "updated_at": 1798516589
+}

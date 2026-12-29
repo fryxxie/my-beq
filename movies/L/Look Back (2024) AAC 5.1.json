@@ -1,0 +1,76 @@
+{
+  "title": "Look Back",
+  "year": "2024",
+  "audioTypes": [
+    "AAC 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 15.3,
+      "gain": 6.911,
+      "q": 0.4422,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0009241524455723",
+            "-1.9984788844062076",
+            "0.9975557339656199"
+          ],
+          "a": [
+            "1.9984788844062076",
+            "-0.9984798864111923"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 45.9,
+      "gain": 8.637,
+      "q": 1.4899,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0005083639760783",
+            "-1.998418540906647",
+            "0.9979250030112997"
+          ],
+          "a": [
+            "1.9984232114487257",
+            "-0.9984286964452995"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "ルックバック",
+  "sortTitle": "look back",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+  "rating": "NR",
+  "runtime": "58",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "1244492",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1%20heatmap.png"
+  ],
+  "digest": "afafd5b1b89fddcf8fe45edfb636a00712f60b43e3e0c5da923693b47e43711f",
+  "created_at": 1798516644,
+  "updated_at": 1798516644
+}

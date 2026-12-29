@@ -1,0 +1,81 @@
+{
+  "title": "Home Alone 3",
+  "year": "1997",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 25.77,
+      "gain": 12.949,
+      "q": 1.7486,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0007872686383352",
+            "-1.9995395327334955",
+            "0.9987551082066827"
+          ],
+          "a": [
+            "1.9995395327334955",
+            "-0.9995423768450179"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 29.96,
+      "gain": 11.337,
+      "q": 1.2758,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0005115333127883",
+            "-1.9988868633715289",
+            "0.9983827105485845"
+          ],
+          "a": [
+            "1.9988895531438686",
+            "-0.9988915540890329"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "home alone 3",
+  "language": "English",
+  "source": "Disc",
+  "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+  "rating": "PG",
+  "runtime": "102",
+  "collection": {
+    "id": 9888,
+    "name": "Home Alone Collection",
+    "poster_path": "/zYPsleQJo1n1rBPlecJBRb3iwSO.jpg",
+    "backdrop_path": "/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+  },
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
+  "theMovieDB": "9714",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "69579de36f80c2fac9bdcbc6be55ee6a13d8b780ee1f3cce496abeff319d4a0a",
+  "created_at": 1798516616,
+  "updated_at": 1798516616
+}
