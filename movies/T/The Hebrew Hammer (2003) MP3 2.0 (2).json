@@ -1,0 +1,75 @@
+{
+  "title": "The Hebrew Hammer",
+  "year": "2003",
+  "audioTypes": [
+    "MP3 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 16.25,
+      "gain": 14.851,
+      "q": 0.6849,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0006843642388061",
+            "-1.9989862045436788",
+            "0.9983044984529661"
+          ],
+          "a": [
+            "1.9989872931819008",
+            "-0.9989877740535501"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 21.39,
+      "gain": -0.736,
+      "q": 5.9815,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9999950006254923",
+            "-1.9997590058883539",
+            "0.9997658836575485"
+          ],
+          "a": [
+            "1.9997589228363182",
+            "-0.9997609673350769"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "hebrew hammer",
+  "language": "English",
+  "source": "Disc",
+  "overview": "When a psychotic Santa tries to destroy Chanukah by hypnotizing Jewish children with bootlegged copies of the Christmas classic \"It's a Wonderful Life,\" it's up to the Hebrew Hammer to save the day. Together with Mohammed, head of the Kwanzaa Liberation Front, the Hammer takes no prisoners in his quest to hunt down the renegade Santa and make the holiday season safe for all.",
+  "runtime": "81",
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "theMovieDB": "19187",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hebrew%20Hammer%20%282003%29%20MP3%202.0%20%282%29.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hebrew%20Hammer%20%282003%29%20MP3%202.0%20%282%29%20heatmap.png"
+  ],
+  "digest": "f8f19f5d2beb1d29e23492bbc65dc4365a588566e9e3e26b85108b75ed5ab391",
+  "created_at": 1798516867,
+  "updated_at": 1798516867
+}

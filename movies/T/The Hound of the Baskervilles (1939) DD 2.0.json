@@ -1,0 +1,49 @@
+{
+  "title": "The Hound of the Baskervilles",
+  "year": "1939",
+  "audioTypes": [
+    "DD 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "sortTitle": "hound of the baskervilles",
+  "note": "Does not require BEQ",
+  "language": "English",
+  "source": "Disc",
+  "overview": "When a nobleman is threatened by a family curse on his newly inherited estate, detective Sherlock Holmes is hired to investigate.",
+  "runtime": "80",
+  "collection": {
+    "id": 478628,
+    "name": "Sherlock Holmes (Basil Rathbone) Collection",
+    "poster_path": "/pghngffyHRai7ko9L5gPmy0d0sg.jpg",
+    "backdrop_path": "/e5NsMo56xOYqt1EwOvy5GYlGrLx.jpg"
+  },
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "theMovieDB": "27118",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hound%20of%20the%20Baskervilles%20%281939%29%20DD%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hound%20of%20the%20Baskervilles%20%281939%29%20DD%202.0%20heatmap.png"
+  ],
+  "digest": "2d6e6d6b61773be67a8288255be70424c51975a0a3bc0c74df4ba401aa21b5fe",
+  "created_at": 1798516785,
+  "updated_at": 1798516785
+}

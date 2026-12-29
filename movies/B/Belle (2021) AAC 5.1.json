@@ -1,0 +1,45 @@
+{
+  "title": "Belle",
+  "year": "2021",
+  "audioTypes": [
+    "AAC 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "altTitle": "竜とそばかすの姫",
+  "sortTitle": "belle",
+  "note": "Does not require BEQ",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Suzu is a 17-year-old high-school student living in a rural town with her father. Wounded by the loss of her mother at a young age, Suzu one day discovers the massive online world \"U\" and dives into this alternate reality as her avatar, Belle. Before long, all of U's eyes are fixed on Belle, when, suddenly, a mysterious, dragon-like figure appears before her.",
+  "rating": "PG",
+  "runtime": "121",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    }
+  ],
+  "theMovieDB": "776305",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/B/Belle%20%282021%29%20AAC%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/B/Belle%20%282021%29%20AAC%205.1%20heatmap.png"
+  ],
+  "digest": "dde215ce49f158292bd6a942bc864ec8471c02a464fb7fd22435d0b3ad18eba9",
+  "created_at": 1798516763,
+  "updated_at": 1798516763
+}

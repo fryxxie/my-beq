@@ -1,0 +1,76 @@
+{
+  "title": "Fiddler on the Roof",
+  "year": "1971",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 26.2,
+      "gain": 22.659,
+      "q": 1.0032,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0011974796354526",
+            "-1.9991041820152398",
+            "0.9979175342057803"
+          ],
+          "a": [
+            "1.99910919915897",
+            "-0.9991099966975021"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 35.95,
+      "gain": 4.941,
+      "q": 0.8756,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0003837973738807",
+            "-1.9976659760270652",
+            "0.9972895277528442"
+          ],
+          "a": [
+            "1.9976675701419446",
+            "-0.9976717310118457"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "fiddler on the roof",
+  "language": "English",
+  "source": "Disc",
+  "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
+  "rating": "G",
+  "runtime": "181",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "theMovieDB": "14811",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fiddler%20on%20the%20Roof%20%281971%29%20DD%205.1%20%282%29.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fiddler%20on%20the%20Roof%20%281971%29%20DD%205.1%20%282%29%20heatmap.png"
+  ],
+  "digest": "9c4cdbaedb4edafdf50bc846b965b7cd43bc2827d1e98479869e2d85ed35bf11",
+  "created_at": 1798516887,
+  "updated_at": 1798516887
+}

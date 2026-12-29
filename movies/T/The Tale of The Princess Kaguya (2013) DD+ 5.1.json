@@ -1,0 +1,61 @@
+{
+  "title": "The Tale of The Princess Kaguya",
+  "year": "2013",
+  "audioTypes": [
+    "DD+ 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 32.46,
+      "gain": 1.658,
+      "q": 1.2659,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000802699454954",
+            "-1.998396702592798",
+            "0.9983213941916345"
+          ],
+          "a": [
+            "1.9983971336811077",
+            "-0.9984012330488202"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "かぐや姫の物語",
+  "sortTitle": "tale of the princess kaguya",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+  "rating": "PG",
+  "runtime": "137",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "theMovieDB": "149871",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20heatmap.png"
+  ],
+  "digest": "51cf1e0b8975c37a7091314b6c8bf09094376c5b53e570f53f9e90990b317950",
+  "created_at": 1798516863,
+  "updated_at": 1798516863
+}

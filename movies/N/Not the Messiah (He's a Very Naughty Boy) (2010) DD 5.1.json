@@ -1,0 +1,99 @@
+{
+  "title": "Not the Messiah (He's a Very Naughty Boy)",
+  "year": "2010",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 56.0,
+      "gain": 5.771,
+      "q": 1.2932,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0004746389731334",
+            "-1.9975882615538412",
+            "0.9971323271327596"
+          ],
+          "a": [
+            "1.9975928013678341",
+            "-0.9976024262919001"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 14.85,
+      "gain": 9.438,
+      "q": 1.8561,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001442423210123",
+            "-1.9995999134734692",
+            "0.9994572972011121"
+          ],
+          "a": [
+            "1.9996004522118602",
+            "-0.9996010007837338"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 22.02,
+      "gain": 7.979,
+      "q": 5.9205,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001157716712865",
+            "-1.9998441575444843",
+            "0.9997304627868147"
+          ],
+          "a": [
+            "1.9998441575444843",
+            "-0.9998462344581013"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "not the messiah (he's a very naughty boy)",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Not The Messiah (He's a Very Naughty Boy) is a comic oratorio based on Monty Python's Life of Brian, which retells the tragic tale of Mandy, impregnated by a Roman soldier, giving birth to Brian, a reluctant revolutionary of the People's Front of Judea who falls in love with Judith, gets mistaken for a Messiah and is arrested by the Romans and sentenced to be crucified. It ranges in reference from Handel, through a naughty Mozart duet, to the Festival of Nine Carols, Bob Dylan, and the classic finale \"Always Look on the Bright Side of Life\".",
+  "rating": "PG",
+  "runtime": "92",
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    },
+    {
+      "id": 36,
+      "name": "History"
+    }
+  ],
+  "theMovieDB": "38877",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/N/Not%20the%20Messiah%20%28He%27s%20a%20Very%20Naughty%20Boy%29%20%282010%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/N/Not%20the%20Messiah%20%28He%27s%20a%20Very%20Naughty%20Boy%29%20%282010%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "c657c6d02c87e29614b28e5b1b1ce39b0f1d460f6533d6cfbc143a8d98549793",
+  "created_at": 1798516728,
+  "updated_at": 1798516728
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Professor Layton and the Eternal Diva",
+  "year": "2009",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 7.3,
+      "gain": 24.908,
+      "q": 0.3754,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0009925444839936",
+            "-1.999378264327536",
+            "0.9983866770995095"
+          ],
+          "a": [
+            "1.9993787157536917",
+            "-0.9993787701573473"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 48.57,
+      "gain": 3.579,
+      "q": 4.0058,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0001646007918306",
+            "-1.999344285967023",
+            "0.9991897873038763"
+          ],
+          "a": [
+            "1.999344285967023",
+            "-0.9993543880957068"
+          ]
+        }
+      }
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 59.23,
+      "gain": -1.948,
+      "q": 4.8194,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.999909652654827",
+            "-1.9990855620719394",
+            "0.9991909306245028"
+          ],
+          "a": [
+            "1.9990855620719394",
+            "-0.9991005832793297"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "altTitle": "レイトン教授と永遠の歌姫",
+  "sortTitle": "professor layton and the eternal diva",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Archeologist and avid puzzle solver Professor Layton and his assistant Luke are caught up in an adventure when a masked figure steals an entire opera house and forces those in attendance to play a high-stakes game. The winner will receive eternal life, but it could mean death for the losers.",
+  "runtime": "99",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "Family"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 9648,
+      "name": "Mystery"
+    }
+  ],
+  "theMovieDB": "41066",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Professor%20Layton%20and%20the%20Eternal%20Diva%20%282009%29%20DD%205.1%20%282%29.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Professor%20Layton%20and%20the%20Eternal%20Diva%20%282009%29%20DD%205.1%20%282%29%20heatmap.png"
+  ],
+  "digest": "eb58d0aae5b972f2148231d0517b44816f2397504ff502cbd5978ef3c020a194",
+  "created_at": 1798516905,
+  "updated_at": 1798516905
+}

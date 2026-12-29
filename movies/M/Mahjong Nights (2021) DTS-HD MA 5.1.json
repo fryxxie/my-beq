@@ -1,0 +1,71 @@
+{
+  "title": "Mahjong Nights",
+  "year": "2021",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 19.44,
+      "gain": -6.891,
+      "q": 2.637,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9999033722632948",
+            "-1.9994100806361321",
+            "0.9995077968188907"
+          ],
+          "a": [
+            "1.9994094216893845",
+            "-0.9994118280289336"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 32.54,
+      "gain": 8.669,
+      "q": 1.598,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0003370056437257",
+            "-1.998956976363032",
+            "0.9986274378191525"
+          ],
+          "a": [
+            "1.9989593337433458",
+            "-0.9989620860825645"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "mahjong nights",
+  "language": "Chinese",
+  "source": "Disc",
+  "overview": "Alexa witnesses a simple mahjong night turned bloody when all the player's dark secrets are discovered - including Alexa's illicit affair with her stepfather.",
+  "runtime": "111",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "873492",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Mahjong%20Nights%20%282021%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Mahjong%20Nights%20%282021%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "bdb897e36e4c48767e4eb5e92d411aae70233e40474937675d2f7a73dc77bd44",
+  "created_at": 1798516713,
+  "updated_at": 1798516713
+}

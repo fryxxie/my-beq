@@ -1,0 +1,62 @@
+{
+  "title": "Ashens and the Polybius Heist",
+  "year": "2020",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 27.65,
+      "gain": 4.562,
+      "q": 0.992,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000240468707725",
+            "-1.9983980882138024",
+            "0.9981618746107829"
+          ],
+          "a": [
+            "1.9983989574775736",
+            "-0.9984014740547366"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "ashens and the polybius heist",
+  "language": "English",
+  "source": "Disc",
+  "overview": "A heist like no other! A motley crew of misfits hunt down an infamous 80's arcade game that can supposedly control people's minds. But is the legend all that it appears? Can the No-Confidence Crew get to it before it's too late? And what do lawnmowers have to do with it? The clock is ticking...",
+  "rating": "PG-13",
+  "runtime": "99",
+  "collection": {
+    "id": 766441,
+    "name": "Ashens Collection",
+    "poster_path": "/cvseeeyMOJC8FgEfIknp6TvkZgw.jpg",
+    "backdrop_path": "/432vNCVHnQ3y4DXwYb5SMNjd3HO.jpg"
+  },
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "theMovieDB": "586239",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Polybius%20Heist%20%282020%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Polybius%20Heist%20%282020%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "98ef6e287b37856bfa5f1f8f31e3031ec733997af229385bff6a027bff97b70d",
+  "created_at": 1798516810,
+  "updated_at": 1798516810
+}

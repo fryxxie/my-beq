@@ -1,0 +1,43 @@
+{
+  "title": "Final Fantasy VII: On the Way to a Smile - Episode Denzel",
+  "year": "2009",
+  "audioTypes": [
+    "DD 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "altTitle": "デンゼルを中心としたオリジナルアニメ",
+  "sortTitle": "final fantasy vii: on the way to a smile - episode denzel",
+  "note": "Does not require BEQ",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "It's been four years since Meteor fell on Midgar. Denzel meets Reeve at an outskirts coffee shop about joining the World Regenesis Organization. Upon the request Denzel tells Reeve about what his life was like prior to the Meteor incident.",
+  "rating": "PG-13",
+  "runtime": "28",
+  "collection": {
+    "id": 140760,
+    "name": "Final Fantasy VII Collection",
+    "poster_path": "/kDYDLqCJTgg3Jsmen2H4iZyBjz7.jpg",
+    "backdrop_path": "/4I3NjLmrHnjCDeZKxPSLYWAe5eo.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "theMovieDB": "59300",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Final%20Fantasy%20VII_%20On%20the%20Way%20to%20a%20Smile%20-%20Episode%20Denzel%20%282009%29%20DD%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Final%20Fantasy%20VII_%20On%20the%20Way%20to%20a%20Smile%20-%20Episode%20Denzel%20%282009%29%20DD%202.0%20heatmap.png"
+  ],
+  "digest": "fa5a14cc1c887ed99309ee6cbb2bd1472505dff855a59b5049ab782c2446c6fa",
+  "created_at": 1798516718,
+  "updated_at": 1798516718
+}

@@ -1,0 +1,81 @@
+{
+  "title": "My Neighbor Totoro",
+  "year": "1988",
+  "audioTypes": [
+    "FLAC 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 50.57,
+      "gain": 4.799,
+      "q": 0.4988,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0009183352228104",
+            "-1.994225851934633",
+            "0.9933219154649263"
+          ],
+          "a": [
+            "1.9942289080254068",
+            "-0.9942371945969629"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 52.61,
+      "gain": 1.971,
+      "q": 3.1055,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000063575422351",
+            "-1.998940993697928",
+            "0.9988906922554013"
+          ],
+          "a": [
+            "1.9989423411082334",
+            "-0.9989529202674466"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "となりのトトロ",
+  "sortTitle": "my neighbor totoro",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+  "rating": "G",
+  "runtime": "86",
+  "genres": [
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
+  "theMovieDB": "8392",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/My%20Neighbor%20Totoro%20%281988%29%20FLAC%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/My%20Neighbor%20Totoro%20%281988%29%20FLAC%202.0%20heatmap.png"
+  ],
+  "digest": "1c0d1b315e0e046e579fd556de9839d0005457e9007fb0f2c45f5a8dfd604fdd",
+  "created_at": 1798516704,
+  "updated_at": 1798516704
+}

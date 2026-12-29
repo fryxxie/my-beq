@@ -1,0 +1,70 @@
+{
+  "title": "Lupin the 3rd: Goemon's Blood Spray",
+  "year": "2017",
+  "audioTypes": [
+    "AAC 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 21.22,
+      "gain": 11.523,
+      "q": 0.8937,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0005253065726498",
+            "-1.9988828691947726",
+            "0.998361304942172"
+          ],
+          "a": [
+            "1.9988842438071475",
+            "-0.9988852369024469"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "LUPIN THE IIIRD 血煙の石川五ェ門",
+  "sortTitle": "lupin the 3rd: goemon's blood spray",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "A yakuza boss hires Goemon Ishikawa, a modern day samurai, to protect him aboard his cruise ship casino. Everything goes sideways when the famous thief, Lupin the Third, tries to rob the vessel. Lupin's being hunted by a powerful and mysterious man: the so called “Ghost of Bermuda.” With Goemon's employer dead in the ensuing chaos, his honor is at stake, and the only way to preserve it is with blood. But this opponent is like no other, and to make things right, Goemon may need to sharpen not only his sword, but himself as well!",
+  "runtime": "54",
+  "collection": {
+    "id": 754601,
+    "name": "Lupin the IIIrd Collection",
+    "poster_path": "/l6yAOuDW9vzGFWqlnPHzX8gp8CG.jpg",
+    "backdrop_path": "/axNjmTvbS70XmuRXklu5s60vyGz.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "456611",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%203rd_%20Goemon%27s%20Blood%20Spray%20%282017%29%20AAC%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%203rd_%20Goemon%27s%20Blood%20Spray%20%282017%29%20AAC%202.0%20heatmap.png"
+  ],
+  "digest": "9ac92bcc007c3cfb1993c413b253872f49c8363713e172630d0178c9d9c7d802",
+  "created_at": 1798516662,
+  "updated_at": 1798516662
+}

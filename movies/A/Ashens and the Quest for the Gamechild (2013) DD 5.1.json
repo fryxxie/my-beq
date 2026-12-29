@@ -1,0 +1,99 @@
+{
+  "title": "Ashens and the Quest for the Gamechild",
+  "year": "2013",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 24.6,
+      "gain": 15.011,
+      "q": 0.804,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0008930674382814",
+            "-1.9986972045677267",
+            "0.9978102843720014"
+          ],
+          "a": [
+            "1.9986997323050184",
+            "-0.9987008240729908"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 9.88,
+      "gain": -4.739,
+      "q": 1.3851,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9998710958159698",
+            "-1.9993864891048256",
+            "0.9995158113097528"
+          ],
+          "a": [
+            "1.9993864891048256",
+            "-0.9993869071257226"
+          ]
+        }
+      }
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 24.77,
+      "gain": -3.471,
+      "q": 5.6401,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.999942194706024",
+            "-1.9996464212375538",
+            "0.9997068543355575"
+          ],
+          "a": [
+            "1.9996464212375538",
+            "-0.9996490490415814"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "ashens and the quest for the gamechild",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Ashens goes on a quest to find the legendary and elusive piece of electronic tech known only as the GameChild.",
+  "runtime": "88",
+  "collection": {
+    "id": 766441,
+    "name": "Ashens Collection",
+    "poster_path": "/cvseeeyMOJC8FgEfIknp6TvkZgw.jpg",
+    "backdrop_path": "/432vNCVHnQ3y4DXwYb5SMNjd3HO.jpg"
+  },
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "theMovieDB": "212481",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Quest%20for%20the%20Gamechild%20%282013%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Quest%20for%20the%20Gamechild%20%282013%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "52f210359ea7d0fe85a49e9d25434ede824c7ac3c68d44c10624104e5ad8fe1c",
+  "created_at": 1798516771,
+  "updated_at": 1798516771
+}

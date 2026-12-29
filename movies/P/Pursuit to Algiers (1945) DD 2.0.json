@@ -1,0 +1,53 @@
+{
+  "title": "Pursuit to Algiers",
+  "year": "1945",
+  "audioTypes": [
+    "DD 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "sortTitle": "pursuit to algiers",
+  "note": "Does not require BEQ",
+  "language": "English",
+  "source": "Disc",
+  "overview": "After the King of Rovenia has been assassinated, Holmes and Watson are engaged to escort his son to Europe via Algiers, aboard a transatlantic ocean liner which also carries a number of  suspicious persons, any of whom may be involved in a plot to also assassinate him.",
+  "runtime": "65",
+  "collection": {
+    "id": 478628,
+    "name": "Sherlock Holmes (Basil Rathbone) Collection",
+    "poster_path": "/pghngffyHRai7ko9L5gPmy0d0sg.jpg",
+    "backdrop_path": "/e5NsMo56xOYqt1EwOvy5GYlGrLx.jpg"
+  },
+  "genres": [
+    {
+      "id": 9648,
+      "name": "Mystery"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "theMovieDB": "50401",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Pursuit%20to%20Algiers%20%281945%29%20DD%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Pursuit%20to%20Algiers%20%281945%29%20DD%202.0%20heatmap.png"
+  ],
+  "digest": "1d73acb3926e7b6a2ed9a95425f752122f2a59f1ba47071cfda3406c751932d5",
+  "created_at": 1798516741,
+  "updated_at": 1798516741
+}

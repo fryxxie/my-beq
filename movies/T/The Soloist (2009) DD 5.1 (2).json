@@ -1,0 +1,75 @@
+{
+  "title": "The Soloist",
+  "year": "2009",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 12.81,
+      "gain": -5.156,
+      "q": 5.202,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.99995146370891",
+            "-1.9997824567018594",
+            "0.9998316958522819"
+          ],
+          "a": [
+            "1.9997824567018594",
+            "-0.9997831595611919"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 25.63,
+      "gain": 4.912,
+      "q": 1.1872,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0002007102206005",
+            "-1.9987711410516726",
+            "0.998574162027962"
+          ],
+          "a": [
+            "1.998771946864135",
+            "-0.9987740664361006"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "soloist",
+  "language": "English",
+  "source": "Disc",
+  "overview": "A Los Angeles journalist befriends a homeless Juilliard-trained musician, while looking for a new article for the paper.",
+  "rating": "PG-13",
+  "runtime": "117",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    }
+  ],
+  "theMovieDB": "17332",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29%20heatmap.png"
+  ],
+  "digest": "66a4adcf0915f8a621c8f803b7caaebbc8dad0c069eeb1d17d62db4e3d9e0a95",
+  "created_at": 1798516908,
+  "updated_at": 1798516908
+}

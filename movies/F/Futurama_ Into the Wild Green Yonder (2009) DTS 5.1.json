@@ -1,0 +1,45 @@
+{
+  "title": "Futurama: Into the Wild Green Yonder",
+  "year": "2009",
+  "audioTypes": [
+    "DTS 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [],
+  "mv": "0",
+  "sortTitle": "futurama: into the wild green yonder",
+  "note": "Does not require BEQ",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Leela becomes an outlaw when she and a group of ecologically-minded feminists attempt to save an asteroid of primitive life forms and the Violet Dwarf star from being destroyed, while Fry joins a secret society and attempts to stop a mysterious species known as the \"Dark Ones\" from destroying all life in the universe.",
+  "runtime": "90",
+  "collection": {
+    "id": 13800,
+    "name": "Futurama Collection",
+    "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+    "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "theMovieDB": "15060",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Into%20the%20Wild%20Green%20Yonder%20%282009%29%20DTS%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Into%20the%20Wild%20Green%20Yonder%20%282009%29%20DTS%205.1%20heatmap.png"
+  ],
+  "digest": "7e5f31b18f919f282405dbf14bb645d9439a8e8d39edd220388e77778c806ccd",
+  "created_at": 1798516698,
+  "updated_at": 1798516698
+}

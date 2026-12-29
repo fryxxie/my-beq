@@ -1,0 +1,88 @@
+{
+  "title": "Futurama: The Beast with a Billion Backs",
+  "year": "2008",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 33.44,
+      "gain": 13.566,
+      "q": 0.4876,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0017968356839462",
+            "-1.9969606508218776",
+            "0.9951742585112312"
+          ],
+          "a": [
+            "1.9969647772647197",
+            "-0.9969669677523357"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 44.27,
+      "gain": -4.949,
+      "q": 1.7272,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9995161365698766",
+            "-1.9977636106739478",
+            "0.9982558600476538"
+          ],
+          "a": [
+            "1.9977636106739478",
+            "-0.9977719966175302"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "futurama: the beast with a billion backs",
+  "language": "English",
+  "source": "Disc",
+  "overview": "Fresh off ripping space-time a new one at the end of \"Bender's Big Score,\" the Planet Express crew is back to mend the tear in reality, or (hopefully) at least not make it worse.  Beyond the tear, though, lurks a being of inconceivable...tentacularity.  What will become of Earth, and indeed, our universe, when faced with the Beast with a Billion Backs?",
+  "runtime": "90",
+  "collection": {
+    "id": 13800,
+    "name": "Futurama Collection",
+    "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+    "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "theMovieDB": "12889",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20The%20Beast%20with%20a%20Billion%20Backs%20%282008%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20The%20Beast%20with%20a%20Billion%20Backs%20%282008%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "2dd1a40757e241ff1d57347d5672ee05d2204d9598c09190d1ddbbf611944b63",
+  "created_at": 1798516686,
+  "updated_at": 1798516686
+}

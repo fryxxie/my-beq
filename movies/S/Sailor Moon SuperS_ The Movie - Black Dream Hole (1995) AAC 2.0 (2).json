@@ -1,0 +1,104 @@
+{
+  "title": "Sailor Moon SuperS: The Movie - Black Dream Hole",
+  "year": "1995",
+  "audioTypes": [
+    "AAC 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 10.71,
+      "gain": 25.886,
+      "q": 0.5209,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0010981518728488",
+            "-1.9993602530905812",
+            "0.9982642809720323"
+          ],
+          "a": [
+            "1.9993612876228386",
+            "-0.9993613983126236"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 13.44,
+      "gain": 12.627,
+      "q": 1.8265,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0003816665559064",
+            "-1.9997664372250474",
+            "0.9993855443560127"
+          ],
+          "a": [
+            "1.9997664372250474",
+            "-0.9997672109119192"
+          ]
+        }
+      }
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 39.87,
+      "gain": -3.103,
+      "q": 3.1151,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9998496479228682",
+            "-1.998992180431177",
+            "0.9991493385103303"
+          ],
+          "a": [
+            "1.998992180431177",
+            "-0.9989989864331985"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "altTitle": "劇場版 美少女戦士セーラームーンSuperS セーラー9戦士集結！ブラック・ドリーム・ホールの奇跡",
+  "sortTitle": "sailor moon supers: the movie - black dream hole",
+  "language": "English",
+  "source": "Disc",
+  "overview": "The wicked Badiyanu has come to capture all Earth's children to gain enough power to absorb the planet in her Black Dream Hole. The Black Dream Hole is in Badiyanu's castle and absorbs the dream energy from children. The more children Badiyanu kidnaps, the larger the dream hole gets. The Sailor Team must save Earth's children and prevent the Black Dream Hole from enveloping the entire planet!",
+  "runtime": "60",
+  "collection": {
+    "id": 263101,
+    "name": "Sailor Moon Collection",
+    "poster_path": "/hd2NXC0bPQ7NGxlXG9EEeRlnPne.jpg",
+    "backdrop_path": "/w1t3H5A9XPaBUZGCo7J73onIpdY.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    }
+  ],
+  "theMovieDB": "28460",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Sailor%20Moon%20SuperS_%20The%20Movie%20-%20Black%20Dream%20Hole%20%281995%29%20AAC%202.0%20%282%29.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Sailor%20Moon%20SuperS_%20The%20Movie%20-%20Black%20Dream%20Hole%20%281995%29%20AAC%202.0%20%282%29%20heatmap.png"
+  ],
+  "digest": "d351b7fcd50b2e46e4312e8e87aea3ac77c22e97889219ca88534b94e4335ea5",
+  "created_at": 1798516859,
+  "updated_at": 1798516859
+}

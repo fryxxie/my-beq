@@ -1,0 +1,108 @@
+{
+  "title": "Lupin the IIIrd: Fujiko's Lie",
+  "year": "2019",
+  "audioTypes": [
+    "LPCM 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "PeakingEQ",
+      "freq": 20.87,
+      "gain": -13.848,
+      "q": 5.2187,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9997686101276467",
+            "-1.999417447218446",
+            "0.9996507023362448"
+          ],
+          "a": [
+            "1.999417447218446",
+            "-0.9994193124638915"
+          ]
+        }
+      }
+    },
+    {
+      "type": "LowShelf",
+      "freq": 27.58,
+      "gain": 22.212,
+      "q": 0.5574,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0022151275818845",
+            "-1.9982863796660244",
+            "0.9960829453287131"
+          ],
+          "a": [
+            "1.998291773072515",
+            "-0.9982926795041066"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 43.94,
+      "gain": -3.828,
+      "q": 1.3075,
+      "biquads": {
+        "96000": {
+          "b": [
+            "0.9995120581218275",
+            "-1.9972537533668728",
+            "0.997749954523776"
+          ],
+          "a": [
+            "1.9972537533668728",
+            "-0.9972620126456037"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "altTitle": "LUPIN THE IIIRD 峰不二子の嘘",
+  "sortTitle": "lupin the iiird: fujiko's lie",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Fujiko Mine, the devastating femme fatale whose only loyalty is to her desire, befriends a young boy whose late father hid away a fortune.  A killer is on the boy's trail and it's up to Fujiko to stop him: but where do her interests really lie?",
+  "runtime": "58",
+  "collection": {
+    "id": 754601,
+    "name": "Lupin the IIIrd Collection",
+    "poster_path": "/l6yAOuDW9vzGFWqlnPHzX8gp8CG.jpg",
+    "backdrop_path": "/axNjmTvbS70XmuRXklu5s60vyGz.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "587870",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%20IIIrd_%20Fujiko%27s%20Lie%20%282019%29%20LPCM%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%20IIIrd_%20Fujiko%27s%20Lie%20%282019%29%20LPCM%202.0%20heatmap.png"
+  ],
+  "digest": "b44bf4eade4cce0d13047a4f4f2aee38413759bc79e59f0209bdc62abb2653e5",
+  "created_at": 1798516669,
+  "updated_at": 1798516669
+}
