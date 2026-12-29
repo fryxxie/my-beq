@@ -1,0 +1,96 @@
+{
+  "title": "Kase-san and Morning Glories",
+  "year": "2018",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 25.52,
+      "gain": 2.168,
+      "q": 2.8718,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000364808823634",
+            "-1.9994509079114817",
+            "0.9994175868313803"
+          ],
+          "a": [
+            "1.9994512568923806",
+            "-0.999453718732844"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 32.36,
+      "gain": 15.501,
+      "q": 0.7455,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.001311077118518",
+            "-1.9981767910502415",
+            "0.9968766526068601"
+          ],
+          "a": [
+            "1.9981813422989263",
+            "-0.9981831784766936"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 34.09,
+      "gain": 2.015,
+      "q": 5.9005,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.000022228131277",
+            "-1.9996382247548008",
+            "0.9996215860683659"
+          ],
+          "a": [
+            "1.9996388033806645",
+            "-0.9996432355737798"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "あさがおと加瀬さん。",
+  "sortTitle": "kase-san and morning glories",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Yamada may be shy and rather clumsy, but the flower gardens at her school have always brought her happiness. Suddenly, a different sort of beauty catches her eye—the vivacious track star, Kase-san. Although the two girls don't seem to have much in common, they soon start a romance where each must learn an important lesson in tending their budding relationship. Can the two girls, so different from each other, learn how to make their first love blossom?",
+  "runtime": "58",
+  "genres": [
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    }
+  ],
+  "theMovieDB": "515295",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/K/Kase-san%20and%20Morning%20Glories%20%282018%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/K/Kase-san%20and%20Morning%20Glories%20%282018%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "eaf8e47777e8c3783d520f67e4d97520061d920a71d18997c0985fabfbf57d33",
+  "created_at": 1798516840,
+  "updated_at": 1798516840
+}

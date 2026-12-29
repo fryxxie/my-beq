@@ -1,0 +1,61 @@
+{
+  "title": "Whisper of the Heart",
+  "year": "1995",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 41.9,
+      "gain": 7.373,
+      "q": 1.1538,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0005093335737385",
+            "-1.9980713094605898",
+            "0.9975734614712446"
+          ],
+          "a": [
+            "1.9980745948683603",
+            "-0.9980795096372127"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "耳をすませば",
+  "sortTitle": "whisper of the heart",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
+  "rating": "G",
+  "runtime": "111",
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10751,
+      "name": "Family"
+    }
+  ],
+  "theMovieDB": "37797",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "cbbb7eb60b8706b7be286a9bfb33420adcf8d3367467875f8a3be46fb1bf6116",
+  "created_at": 1798516933,
+  "updated_at": 1798516933
+}

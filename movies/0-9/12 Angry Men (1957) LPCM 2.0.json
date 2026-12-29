@@ -1,0 +1,32 @@
+{
+  "title": "12 Angry Men",
+  "year": "1957",
+  "audioTypes": [
+    "LPCM 2.0"
+  ],
+  "content_type": "film",
+  "author": "",
+  "filters": [],
+  "mv": "+0",
+  "sortTitle": "12 angry men",
+  "note": "Does not require BEQ",
+  "language": "English",
+  "source": "Disc",
+  "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
+  "rating": "NR",
+  "runtime": "97",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    }
+  ],
+  "theMovieDB": "389",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/0-9/12%20Angry%20Men%20%281957%29%20LPCM%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/0-9/12%20Angry%20Men%20%281957%29%20LPCM%202.0%20heatmap.png"
+  ],
+  "digest": "1bbdfbd02a9310a7e99d6c4032c82607f8e170b26eb591b3172f2c1bbc7eac2e",
+  "created_at": 1798516787,
+  "updated_at": 1798516787
+}

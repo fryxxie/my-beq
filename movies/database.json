@@ -3972,6 +3972,81 @@
     ],
     "theMovieDB": "17332",
     "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "66a4adcf0915f8a621c8f803b7caaebbc8dad0c069eeb1d17d62db4e3d9e0a95",
+    "created_at": 1798516908,
+    "updated_at": 1798516908
+  },
+  {
+    "title": "The Soloist",
+    "year": "2009",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 12.81,
+        "gain": -5.156,
+        "q": 5.202,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.99995146370891",
+              "-1.9997824567018594",
+              "0.9998316958522819"
+            ],
+            "a": [
+              "1.9997824567018594",
+              "-0.9997831595611919"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 25.63,
+        "gain": 4.912,
+        "q": 1.1872,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002007102206005",
+              "-1.9987711410516726",
+              "0.998574162027962"
+            ],
+            "a": [
+              "1.998771946864135",
+              "-0.9987740664361006"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "soloist",
+    "language": "English",
+    "source": "Disc",
+    "overview": "A Los Angeles journalist befriends a homeless Juilliard-trained musician, while looking for a new article for the paper.",
+    "rating": "PG-13",
+    "runtime": "117",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10402,
+        "name": "Music"
+      }
+    ],
+    "theMovieDB": "17332",
+    "images": [
       "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1.png",
       "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20heatmap.png"
     ],
@@ -4033,11 +4108,133 @@
     ],
     "theMovieDB": "149871",
     "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "51cf1e0b8975c37a7091314b6c8bf09094376c5b53e570f53f9e90990b317950",
+    "created_at": 1798516920,
+    "updated_at": 1798516920
+  },
+  {
+    "title": "The Tale of The Princess Kaguya",
+    "year": "2013",
+    "audioTypes": [
+      "DD+ 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 32.46,
+        "gain": 1.658,
+        "q": 1.2659,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000802699454954",
+              "-1.998396702592798",
+              "0.9983213941916345"
+            ],
+            "a": [
+              "1.9983971336811077",
+              "-0.9984012330488202"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "かぐや姫の物語",
+    "sortTitle": "tale of the princess kaguya",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+    "rating": "PG",
+    "runtime": "137",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 14,
+        "name": "Fantasy"
+      }
+    ],
+    "theMovieDB": "149871",
+    "images": [
       "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1.png",
       "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20heatmap.png"
     ],
     "digest": "51cf1e0b8975c37a7091314b6c8bf09094376c5b53e570f53f9e90990b317950",
     "created_at": 1798516863,
     "updated_at": 1798516863
+  },
+  {
+    "title": "Whisper of the Heart",
+    "year": "1995",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 41.9,
+        "gain": 7.373,
+        "q": 1.1538,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005093335737385",
+              "-1.9980713094605898",
+              "0.9975734614712446"
+            ],
+            "a": [
+              "1.9980745948683603",
+              "-0.9980795096372127"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "耳をすませば",
+    "sortTitle": "whisper of the heart",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
+    "rating": "G",
+    "runtime": "111",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      }
+    ],
+    "theMovieDB": "37797",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "cbbb7eb60b8706b7be286a9bfb33420adcf8d3367467875f8a3be46fb1bf6116",
+    "created_at": 1798516933,
+    "updated_at": 1798516933
   }
 ]

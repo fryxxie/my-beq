@@ -1,0 +1,101 @@
+{
+  "title": "The Naked Gun: From the Files of Police Squad!",
+  "year": "1988",
+  "audioTypes": [
+    "DTS-HD MA 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 22.44,
+      "gain": 22.708,
+      "q": 0.6995,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0014731512174526",
+            "-1.9989041417389897",
+            "0.9974389580930405"
+          ],
+          "a": [
+            "1.9989078338519126",
+            "-0.9989084171975707"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 32.69,
+      "gain": 0.491,
+      "q": 5.814,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000052645425621",
+            "-1.9996326508346403",
+            "0.9996320943649716"
+          ],
+          "a": [
+            "1.9996327802134617",
+            "-0.9996372295287121"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "PeakingEQ",
+      "freq": 41.71,
+      "gain": 2.084,
+      "q": 3.7742,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000869518237279",
+            "-1.9993512162274323",
+            "0.9992717144349538"
+          ],
+          "a": [
+            "1.9993512162274323",
+            "-0.9993586662586819"
+          ]
+        }
+      }
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "naked gun: from the files of police squad!",
+  "language": "English",
+  "source": "Disc",
+  "overview": "When the bumbling Lieutenant Frank Drebin investigates events following the shooting of his partner, he stumbles upon an attempt to assassinate Queen Elizabeth II.",
+  "rating": "PG-13",
+  "runtime": "86",
+  "collection": {
+    "id": 37139,
+    "name": "The Naked Gun Collection",
+    "poster_path": "/5NEHozSumMyKCfkX7j8E3sEmXbk.jpg",
+    "backdrop_path": "/patl2k4AK0S6wVo1DwOp4nmvNLm.jpg"
+  },
+  "genres": [
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "theMovieDB": "37136",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Naked%20Gun_%20From%20the%20Files%20of%20Police%20Squad%21%20%281988%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Naked%20Gun_%20From%20the%20Files%20of%20Police%20Squad%21%20%281988%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
+  "digest": "904b52ac1a77dd83316993e19969ce4f4c610e519078606a34174f323ee86882",
+  "created_at": 1798516880,
+  "updated_at": 1798516880
+}
