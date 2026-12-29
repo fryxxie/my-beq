@@ -14,19 +14,46 @@ jobs:
         run: |
           mkdir out
           python3 - <<'PY'
-          import json, pathlib
-          out = []
+          import cmath, json, math, pathlib
+
+          def boost(filters, hz, fs=96000):
+              total = 0.0
+              for f in filters:
+                  w, A = 2 * math.pi * f['freq'] / fs, 10 ** (f['gain'] / 40)
+                  c, al = math.cos(w), math.sin(w) / (2 * f['q'])
+                  if f['type'] == 'PeakingEQ':
+                      n, d = (1 + al * A, -2 * c, 1 - al * A), (1 + al / A, -2 * c, 1 - al / A)
+                  elif f['type'] == 'LowShelf':
+                      s = 2 * math.sqrt(A) * al
+                      n = (A * (A + 1 - (A - 1) * c + s), 2 * A * (A - 1 - (A + 1) * c), A * (A + 1 - (A - 1) * c - s))
+                      d = (A + 1 + (A - 1) * c + s, -2 * (A - 1 + (A + 1) * c), A + 1 + (A - 1) * c - s)
+                  else:
+                      continue
+                  z = cmath.exp(-2j * math.pi * hz / fs)
+                  total += 20 * math.log10(abs((n[0] + n[1] * z + n[2] * z * z) / (d[0] + d[1] * z + d[2] * z * z)))
+              return total
+
+          out, seen = [], set()
           for p in sorted(pathlib.Path('movies').rglob('*.json')):
               if p.name == 'database.json':
                   continue
               r = json.loads(p.read_text(encoding='utf-8'))
+              if not r.get('filters') or r.get('digest') in seen:   # nothing to load, or an exact duplicate
+                  continue
+              seen.add(r.get('digest'))
               r['genres'] = [g['name'] if isinstance(g, dict) else g for g in r.get('genres', [])]
               r['mv'] = '0'
               r['author'] = r.get('author') or 'fryxxie'
               r['filterAuthor'] = r.get('filterAuthor') or r['author']
+              own = r.get('warning') or []
+              warning = [own] if isinstance(own, str) else list(own)
+              hz, most = max(((h, boost(r['filters'], h)) for h in (16, 20, 25, 31.5)), key=lambda v: v[1])
+              if most > 12:
+                  warning.append(f'Big boost, +{most:.0f} dB at {hz:.0f} Hz. Start quiet.')
+              r['warning'] = warning
               out.append(r)
           pathlib.Path('out/database.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf-8')
-          print(len(out), 'filters')
+          print(len(out), 'filters,', sum(bool(r['warning']) for r in out), 'with a warning')
           PY
       - name: Publish to the ezbeq branch
         run: |
