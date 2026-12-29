@@ -302,6 +302,225 @@
     "updated_at": 1798516416
   },
   {
+    "title": "Love Live! The School Idol Movie",
+    "year": "2015",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 23.22,
+        "gain": 3.993,
+        "q": 5.0117,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000703081728468",
+              "-1.9997567509915808",
+              "0.9996887521662703"
+            ],
+            "a": [
+              "1.9997567509915808",
+              "-0.9997590603391171"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 37.44,
+        "gain": 12.213,
+        "q": 1.0041,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0008771703477921",
+              "-1.9982767919219633",
+              "0.9974117398644444"
+            ],
+            "a": [
+              "1.9982813659477543",
+              "-0.9982843361864461"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ラブライブ！The School Idol Movie",
+    "sortTitle": "love live! the school idol movie",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Although μ's, the defending champions of the school idol tournament, plans to dissolve their group after the graduation of their senior members, they receive news that leads them to holding a concert event! The 9 girls continue to learn and grow in this new and unfamiliar world. What is the last thing that these girls can do as school idols? With the clock ticking, what kind of meaning will the μ's members find in performing the most exciting live performance?",
+    "runtime": "99",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 10402,
+        "name": "Music"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ],
+    "theMovieDB": "333623",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20The%20School%20Idol%20Movie%20%282015%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20The%20School%20Idol%20Movie%20%282015%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "5071fb8e0898de85bedafc31ac2aa84bbc348bcf172c70c2a373b36cbbb31a55",
+    "created_at": 1798516424,
+    "updated_at": 1798516424
+  },
+  {
+    "title": "Macross Frontier: The False Songstress",
+    "year": "2009",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 10.66,
+        "gain": 12.643,
+        "q": 0.9597,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002705512300922",
+              "-1.999494271954786",
+              "0.9992247283451907"
+            ],
+            "a": [
+              "1.999494658243623",
+              "-0.9994948932864454"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "劇場版 マクロスF 虚空歌姫 ~イツワリノウタヒメ~",
+    "sortTitle": "macross frontier: the false songstress",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Half retelling of the original Frontier series, half new story. Conspiracies arise within the Frontier government when Sheryl Nome arrives to the colonial fleet for her concert and is soon marked as a spy for Galaxy while childhood friends, Alto Saotome and Ranka Lee both try to achieve their dreams as the battle between Frontier and the Vajra draws closer.",
+    "runtime": "120",
+    "collection": {
+      "id": 97462,
+      "name": "Macross Frontier Collection",
+      "poster_path": "/5ltrULudYAiK8taxxLmfMeDMOsz.jpg",
+      "backdrop_path": "/n6eso1OB5ZDGUtARJcQ7MqXBbyP.jpg"
+    },
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      },
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 878,
+        "name": "Science Fiction"
+      }
+    ],
+    "theMovieDB": "48625",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20False%20Songstress%20%282009%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20False%20Songstress%20%282009%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "5b7f15a623d356ab2c16887fc1d3e1e8ab9ea34648dbdecc34bd0ebd9f78d98f",
+    "created_at": 1798516432,
+    "updated_at": 1798516432
+  },
+  {
+    "title": "Macross Frontier: The Wings of Farewell",
+    "year": "2011",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 13.84,
+        "gain": 12.451,
+        "q": 1.2125,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002737434020907",
+              "-1.999477029993005",
+              "0.9992049663659252"
+            ],
+            "a": [
+              "1.9994776695850436",
+              "-0.9994780701759777"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "劇場版 マクロスF 恋離飛翼 ～サヨナラノツバサ～",
+    "sortTitle": "macross frontier: the wings of farewell",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Picking up from where the previous movie left off, Ranka's star career flourishes while Sheryl's health rapidly deteriorates after collapsing during a live performance. At the same time, separate factions are maneuvering behind the scenes seeking to control the Vajra horde by utilizing the singing abilities of the two songstresses. As the entire Macross Frontier fleet begins to wage its final war on the Vajra, Alto finally makes a choice between Ranka and Sheryl.",
+    "runtime": "115",
+    "collection": {
+      "id": 97462,
+      "name": "Macross Frontier Collection",
+      "poster_path": "/5ltrULudYAiK8taxxLmfMeDMOsz.jpg",
+      "backdrop_path": "/n6eso1OB5ZDGUtARJcQ7MqXBbyP.jpg"
+    },
+    "genres": [
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      },
+      {
+        "id": 878,
+        "name": "Science Fiction"
+      }
+    ],
+    "theMovieDB": "60964",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "825cc909d309652a2f0f4879839b7d953ea35173513f7da493d752b7f67c7ba7",
+    "created_at": 1798516442,
+    "updated_at": 1798516442
+  },
+  {
     "title": "One Piece Film: Strong World",
     "year": "2010",
     "audioTypes": [

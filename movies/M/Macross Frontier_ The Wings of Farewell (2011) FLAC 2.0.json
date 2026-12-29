@@ -1,0 +1,70 @@
+{
+  "title": "Macross Frontier: The Wings of Farewell",
+  "year": "2011",
+  "audioTypes": [
+    "FLAC 2.0"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 13.84,
+      "gain": 12.451,
+      "q": 1.2125,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0002737434020907",
+            "-1.999477029993005",
+            "0.9992049663659252"
+          ],
+          "a": [
+            "1.9994776695850436",
+            "-0.9994780701759777"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "altTitle": "劇場版 マクロスF 恋離飛翼 ～サヨナラノツバサ～",
+  "sortTitle": "macross frontier: the wings of farewell",
+  "language": "Japanese",
+  "source": "Disc",
+  "overview": "Picking up from where the previous movie left off, Ranka's star career flourishes while Sheryl's health rapidly deteriorates after collapsing during a live performance. At the same time, separate factions are maneuvering behind the scenes seeking to control the Vajra horde by utilizing the singing abilities of the two songstresses. As the entire Macross Frontier fleet begins to wage its final war on the Vajra, Alto finally makes a choice between Ranka and Sheryl.",
+  "runtime": "115",
+  "collection": {
+    "id": 97462,
+    "name": "Macross Frontier Collection",
+    "poster_path": "/5ltrULudYAiK8taxxLmfMeDMOsz.jpg",
+    "backdrop_path": "/n6eso1OB5ZDGUtARJcQ7MqXBbyP.jpg"
+  },
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "theMovieDB": "60964",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0%20heatmap.png"
+  ],
+  "digest": "825cc909d309652a2f0f4879839b7d953ea35173513f7da493d752b7f67c7ba7",
+  "created_at": 1798516442,
+  "updated_at": 1798516442
+}
