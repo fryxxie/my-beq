@@ -1,0 +1,77 @@
+{
+  "title": "Futurama: Bender's Game",
+  "year": "2008",
+  "audioTypes": [
+    "DTS 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 25.7,
+      "gain": 6.337,
+      "q": 0.7916,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0003899004955557",
+            "-1.9982279373098386",
+            "0.9978421080307586"
+          ],
+          "a": [
+            "1.9982289915222655",
+            "-0.9982309543138869"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "futurama: bender's game",
+  "language": "English",
+  "source": "Disc",
+  "overview": "When Leela is insulted by a group of space-rednecks (like regular rednecks, but in space), she enters the Planet Express ship in a demolition derby. Leela emerges victorious, but when she brings the damaged ship home, and the Professor sees the fuel gauge, he's enraged by the hit he's going to take at the Dark Matter pump.  Now the crew have to find a way to break Mom's stranglehold on starship fuel, even if they have to wade through a Lord of the Rings-inspired fantasy-land to do it!",
+  "runtime": "88",
+  "collection": {
+    "id": 13800,
+    "name": "Futurama Collection",
+    "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+    "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    },
+    {
+      "id": 12,
+      "name": "Adventure"
+    }
+  ],
+  "theMovieDB": "13253",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Game%20%282008%29%20DTS%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Game%20%282008%29%20DTS%205.1%20heatmap.png"
+  ],
+  "digest": "05d5d3d6fe1100d4219f8c0671bf1637e993a28ac8368b6e2126bf5755bea895",
+  "created_at": 1798514049,
+  "updated_at": 1798514049
+}
