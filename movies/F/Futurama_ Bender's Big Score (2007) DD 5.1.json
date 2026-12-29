@@ -1,0 +1,89 @@
+{
+  "title": "Futurama: Bender's Big Score",
+  "year": "2007",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "fryxxie",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 36.4,
+      "gain": 0.835,
+      "q": 4.2168,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0000137120777455",
+            "-1.9994429159768858",
+            "0.9994351574368562"
+          ],
+          "a": [
+            "1.999443188817803",
+            "-0.999448596673685"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 25.16,
+      "gain": 12.5,
+      "q": 0.6751,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0008969342407485",
+            "-1.998295842980077",
+            "0.9974044725088909"
+          ],
+          "a": [
+            "1.9982979651760158",
+            "-0.9982992845537008"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "0",
+  "sortTitle": "futurama: bender's big score",
+  "language": "English",
+  "source": "Disc",
+  "overview": "The Planet Express crew return from cancellation, only to be robbed blind by hideous \"sprunging\" scam artists.  Things go from bad to worse when the scammers hack Bender, start traveling through time, and take Earth over entirely!  Will the crew be able to save the day, or will Bender's larcenous tendencies and their general incompetence doom them all?",
+  "runtime": "89",
+  "collection": {
+    "id": 13800,
+    "name": "Futurama Collection",
+    "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+    "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+  },
+  "genres": [
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    }
+  ],
+  "theMovieDB": "7249",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Big%20Score%20%282007%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Big%20Score%20%282007%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "31501100e2e5c35c472c5c43d9d06e92321aaa245dea3c2dc01cb0ef0cc27819",
+  "created_at": 1798514063,
+  "updated_at": 1798514063
+}
