@@ -1,0 +1,80 @@
+{
+  "title": "Love Live! Sunshine!! The School Idol Movie: Over the Rainbow",
+  "year": "2019",
+  "audioTypes": [
+    "DD 5.1"
+  ],
+  "content_type": "film",
+  "author": "",
+  "filters": [
+    {
+      "type": "LowShelf",
+      "freq": 13.93,
+      "gain": 17.059,
+      "q": 0.3542,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0013146728996734",
+            "-1.9984246378053896",
+            "0.9971121823493249"
+          ],
+          "a": [
+            "1.9984255909762725",
+            "-0.9984259020781154"
+          ]
+        }
+      },
+      "count": 1
+    },
+    {
+      "type": "LowShelf",
+      "freq": 29.53,
+      "gain": 10.272,
+      "q": 1.2078,
+      "biquads": {
+        "96000": {
+          "b": [
+            "1.0004809112930266",
+            "-1.9988056728542556",
+            "0.9983315050671818"
+          ],
+          "a": [
+            "1.9988080112374693",
+            "-0.998810077976995"
+          ]
+        }
+      },
+      "count": 1
+    }
+  ],
+  "mv": "+24.7247",
+  "altTitle": "ラブライブ! サンシャイン!! The School Idol Movie Over The Rainbow",
+  "sortTitle": "love live! sunshine!! the school idol movie: over the rainbow",
+  "language": "English",
+  "source": "Disc",
+  "overview": "After the idol group Aqours has won the final Love Live! contest, its remaining members prepare to enroll at a new school only to run into some unexpected trouble while the former members go missing on the way to their graduation trip. Separated, the girls begin to realize the value of their friendships as they attempt to find a solution to their various crises.",
+  "runtime": "100",
+  "genres": [
+    {
+      "id": 10402,
+      "name": "Music"
+    },
+    {
+      "id": 16,
+      "name": "Animation"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    }
+  ],
+  "theMovieDB": "529589",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20Sunshine%21%21%20The%20School%20Idol%20Movie_%20Over%20the%20Rainbow%20%282019%29%20DD%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20Sunshine%21%21%20The%20School%20Idol%20Movie_%20Over%20the%20Rainbow%20%282019%29%20DD%205.1%20heatmap.png"
+  ],
+  "digest": "7e6cf9de4cb45429da5204bb074f01719eaf15c9a80e02f3025993ce7da39399",
+  "created_at": 1798516416,
+  "updated_at": 1798516416
+}
