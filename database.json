@@ -1,0 +1,2899 @@
+[
+  {
+    "title": "Ashens and the Polybius Heist",
+    "year": "2020",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 27.65,
+        "gain": 4.562,
+        "q": 0.992,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000240468707725",
+              "-1.9983980882138024",
+              "0.9981618746107829"
+            ],
+            "a": [
+              "1.9983989574775736",
+              "-0.9984014740547366"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "ashens and the polybius heist",
+    "language": "English",
+    "source": "Disc",
+    "overview": "A heist like no other! A motley crew of misfits hunt down an infamous 80's arcade game that can supposedly control people's minds. But is the legend all that it appears? Can the No-Confidence Crew get to it before it's too late? And what do lawnmowers have to do with it? The clock is ticking...",
+    "rating": "PG-13",
+    "runtime": "99",
+    "collection": {
+      "id": 766441,
+      "name": "Ashens Collection",
+      "poster_path": "/cvseeeyMOJC8FgEfIknp6TvkZgw.jpg",
+      "backdrop_path": "/432vNCVHnQ3y4DXwYb5SMNjd3HO.jpg"
+    },
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ],
+    "theMovieDB": "586239",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Polybius%20Heist%20%282020%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Polybius%20Heist%20%282020%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "98ef6e287b37856bfa5f1f8f31e3031ec733997af229385bff6a027bff97b70d",
+    "created_at": 1798516810,
+    "updated_at": 1798516810,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Ashens and the Quest for the Gamechild",
+    "year": "2013",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 24.6,
+        "gain": 15.011,
+        "q": 0.804,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0008930674382814",
+              "-1.9986972045677267",
+              "0.9978102843720014"
+            ],
+            "a": [
+              "1.9986997323050184",
+              "-0.9987008240729908"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 9.88,
+        "gain": -4.739,
+        "q": 1.3851,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9998710958159698",
+              "-1.9993864891048256",
+              "0.9995158113097528"
+            ],
+            "a": [
+              "1.9993864891048256",
+              "-0.9993869071257226"
+            ]
+          }
+        }
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 24.77,
+        "gain": -3.471,
+        "q": 5.6401,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.999942194706024",
+              "-1.9996464212375538",
+              "0.9997068543355575"
+            ],
+            "a": [
+              "1.9996464212375538",
+              "-0.9996490490415814"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "ashens and the quest for the gamechild",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Ashens goes on a quest to find the legendary and elusive piece of electronic tech known only as the GameChild.",
+    "runtime": "88",
+    "collection": {
+      "id": 766441,
+      "name": "Ashens Collection",
+      "poster_path": "/cvseeeyMOJC8FgEfIknp6TvkZgw.jpg",
+      "backdrop_path": "/432vNCVHnQ3y4DXwYb5SMNjd3HO.jpg"
+    },
+    "genres": [
+      "Comedy",
+      "Adventure"
+    ],
+    "theMovieDB": "212481",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Quest%20for%20the%20Gamechild%20%282013%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/A/Ashens%20and%20the%20Quest%20for%20the%20Gamechild%20%282013%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "52f210359ea7d0fe85a49e9d25434ede824c7ac3c68d44c10624104e5ad8fe1c",
+    "created_at": 1798516771,
+    "updated_at": 1798516771,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Chicago",
+    "year": "2002",
+    "audioTypes": [
+      "AAC 7.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 25.71,
+        "gain": 6.494,
+        "q": 0.2856,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0011055249426801",
+              "-1.9951214953507146",
+              "0.9940200753916467"
+            ],
+            "a": [
+              "1.9951225760323679",
+              "-0.9951245196526735"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 27.22,
+        "gain": 12.172,
+        "q": 3.731,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001719051650917",
+              "-1.9996596985704094",
+              "0.9994941881106164"
+            ],
+            "a": [
+              "1.999662108531891",
+              "-0.9996636833142265"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 38.16,
+        "gain": 7.773,
+        "q": 2.1527,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000536429511702",
+              "-1.9992523739763093",
+              "0.9987221799857511"
+            ],
+            "a": [
+              "1.9992523739763093",
+              "-0.9992586094974532"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "chicago",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago.",
+    "rating": "PG-13",
+    "runtime": "113",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "theMovieDB": "1574",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/C/Chicago%20%282002%29%20AAC%207.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/C/Chicago%20%282002%29%20AAC%207.1%20heatmap.png"
+    ],
+    "digest": "ea1403df87cb80115e91e750dbbe30eca19ed3a515037cc1f9e815a788097ead",
+    "created_at": 1798516483,
+    "updated_at": 1798516483,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +25 dB at 20 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Fantasia 2000",
+    "year": "2000",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 22.57,
+        "gain": -0.738,
+        "q": 5.8768,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9999946146632167",
+              "-1.9997410910631872",
+              "0.9997485674987511"
+            ],
+            "a": [
+              "1.9997409983445082",
+              "-0.9997432748806468"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 34.16,
+        "gain": 0.758,
+        "q": 5.9403,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000083195242637",
+              "-1.999626815281183",
+              "0.9996237163864996"
+            ],
+            "a": [
+              "1.9996270334213218",
+              "-0.999631817770625"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 63.49,
+        "gain": 1.637,
+        "q": 1.8909,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001042863001883",
+              "-1.9978884322243713",
+              "0.9978030997755818"
+            ],
+            "a": [
+              "1.9978900600932017",
+              "-0.9979057582069397"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "fantasia 2000",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Blending lively music and brilliant animation, this sequel to the original 'Fantasia' restores 'The Sorcerer's Apprentice' and adds seven new shorts.",
+    "runtime": "74",
+    "collection": {
+      "id": 55427,
+      "name": "Fantasia Collection",
+      "poster_path": "/ldzKpOvGVl8NWQPdAYJEZpAvPIo.jpg",
+      "backdrop_path": "/p5EhtgmoodjHOfpvoy0HjSfmNXr.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Family",
+      "Music"
+    ],
+    "theMovieDB": "49948",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fantasia%202000%20%282000%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "35723e26a044f3f30a34c94d958b8b0906ee6c113cdd53cb2451b0cb1e87d9c0",
+    "created_at": 1798516528,
+    "updated_at": 1798516528,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Fiddler on the Roof",
+    "year": "1971",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 26.2,
+        "gain": 22.659,
+        "q": 1.0032,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0011974796354526",
+              "-1.9991041820152398",
+              "0.9979175342057803"
+            ],
+            "a": [
+              "1.99910919915897",
+              "-0.9991099966975021"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 35.95,
+        "gain": 4.941,
+        "q": 0.8756,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003837973738807",
+              "-1.9976659760270652",
+              "0.9972895277528442"
+            ],
+            "a": [
+              "1.9976675701419446",
+              "-0.9976717310118457"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "fiddler on the roof",
+    "language": "English",
+    "source": "Disc",
+    "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
+    "rating": "G",
+    "runtime": "181",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "theMovieDB": "14811",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fiddler%20on%20the%20Roof%20%281971%29%20DD%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Fiddler%20on%20the%20Roof%20%281971%29%20DD%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "9c4cdbaedb4edafdf50bc846b965b7cd43bc2827d1e98479869e2d85ed35bf11",
+    "created_at": 1798516887,
+    "updated_at": 1798516887,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +26 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Futurama: Bender's Big Score",
+    "year": "2007",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 36.4,
+        "gain": 0.835,
+        "q": 4.2168,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000137120777455",
+              "-1.9994429159768858",
+              "0.9994351574368562"
+            ],
+            "a": [
+              "1.999443188817803",
+              "-0.999448596673685"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 25.16,
+        "gain": 12.5,
+        "q": 0.6751,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0008969342407485",
+              "-1.998295842980077",
+              "0.9974044725088909"
+            ],
+            "a": [
+              "1.9982979651760158",
+              "-0.9982992845537008"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "futurama: bender's big score",
+    "language": "English",
+    "source": "Disc",
+    "overview": "The Planet Express crew return from cancellation, only to be robbed blind by hideous \"sprunging\" scam artists.  Things go from bad to worse when the scammers hack Bender, start traveling through time, and take Earth over entirely!  Will the crew be able to save the day, or will Bender's larcenous tendencies and their general incompetence doom them all?",
+    "runtime": "89",
+    "collection": {
+      "id": 13800,
+      "name": "Futurama Collection",
+      "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+      "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Science Fiction",
+      "Romance"
+    ],
+    "theMovieDB": "7249",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Big%20Score%20%282007%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Big%20Score%20%282007%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "31501100e2e5c35c472c5c43d9d06e92321aaa245dea3c2dc01cb0ef0cc27819",
+    "created_at": 1798514063,
+    "updated_at": 1798514063,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Futurama: Bender's Game",
+    "year": "2008",
+    "audioTypes": [
+      "DTS 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 25.7,
+        "gain": 6.337,
+        "q": 0.7916,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003899004955557",
+              "-1.9982279373098386",
+              "0.9978421080307586"
+            ],
+            "a": [
+              "1.9982289915222655",
+              "-0.9982309543138869"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "futurama: bender's game",
+    "language": "English",
+    "source": "Disc",
+    "overview": "When Leela is insulted by a group of space-rednecks (like regular rednecks, but in space), she enters the Planet Express ship in a demolition derby. Leela emerges victorious, but when she brings the damaged ship home, and the Professor sees the fuel gauge, he's enraged by the hit he's going to take at the Dark Matter pump.  Now the crew have to find a way to break Mom's stranglehold on starship fuel, even if they have to wade through a Lord of the Rings-inspired fantasy-land to do it!",
+    "runtime": "88",
+    "collection": {
+      "id": 13800,
+      "name": "Futurama Collection",
+      "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+      "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Science Fiction",
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "theMovieDB": "13253",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Game%20%282008%29%20DTS%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20Bender%27s%20Game%20%282008%29%20DTS%205.1%20heatmap.png"
+    ],
+    "digest": "05d5d3d6fe1100d4219f8c0671bf1637e993a28ac8368b6e2126bf5755bea895",
+    "created_at": 1798514049,
+    "updated_at": 1798514049,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Futurama: The Beast with a Billion Backs",
+    "year": "2008",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 33.44,
+        "gain": 13.566,
+        "q": 0.4876,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0017968356839462",
+              "-1.9969606508218776",
+              "0.9951742585112312"
+            ],
+            "a": [
+              "1.9969647772647197",
+              "-0.9969669677523357"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 44.27,
+        "gain": -4.949,
+        "q": 1.7272,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9995161365698766",
+              "-1.9977636106739478",
+              "0.9982558600476538"
+            ],
+            "a": [
+              "1.9977636106739478",
+              "-0.9977719966175302"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "futurama: the beast with a billion backs",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Fresh off ripping space-time a new one at the end of \"Bender's Big Score,\" the Planet Express crew is back to mend the tear in reality, or (hopefully) at least not make it worse.  Beyond the tear, though, lurks a being of inconceivable...tentacularity.  What will become of Earth, and indeed, our universe, when faced with the Beast with a Billion Backs?",
+    "runtime": "90",
+    "collection": {
+      "id": 13800,
+      "name": "Futurama Collection",
+      "poster_path": "/mPEaqGC1NZoHyDaae4QA9JuAAe5.jpg",
+      "backdrop_path": "/wZ1Xuwhu4hbcHPAAZz9sFTIZTKX.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Science Fiction",
+      "Romance"
+    ],
+    "theMovieDB": "12889",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20The%20Beast%20with%20a%20Billion%20Backs%20%282008%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/F/Futurama_%20The%20Beast%20with%20a%20Billion%20Backs%20%282008%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "2dd1a40757e241ff1d57347d5672ee05d2204d9598c09190d1ddbbf611944b63",
+    "created_at": 1798516686,
+    "updated_at": 1798516686,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Happiest Season",
+    "year": "2020",
+    "audioTypes": [
+      "DD+ 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 18.0,
+        "gain": 5.592,
+        "q": 2.2883,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001685716302526",
+              "-1.9996255451513716",
+              "0.9994583611751848"
+            ],
+            "a": [
+              "1.9996255451513716",
+              "-0.9996269328054374"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 15.28,
+        "gain": 12.911,
+        "q": 1.05,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003624291788933",
+              "-1.999342093423264",
+              "0.9989817665526164"
+            ],
+            "a": [
+              "1.9993429068296467",
+              "-0.9993433823251276"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 36.29,
+        "gain": 4.687,
+        "q": 5.8768,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001103555753441",
+              "-1.9996858188449713",
+              "0.9995811038526897"
+            ],
+            "a": [
+              "1.9996858188449713",
+              "-0.9996914594280341"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "happiest season",
+    "language": "English",
+    "source": "Disc",
+    "overview": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
+    "rating": "PG-13",
+    "runtime": "102",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "theMovieDB": "520172",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Happiest%20Season%20%282020%29%20DD%2B%205.1%20heatmap.png"
+    ],
+    "digest": "e290b3fd961c8bdbaebd1747752d52213d6d168502ddc7e04602f5e368ac48f5",
+    "created_at": 1798516572,
+    "updated_at": 1798516572,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Home Alone 3",
+    "year": "1997",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 25.77,
+        "gain": 12.949,
+        "q": 1.7486,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0007872686383352",
+              "-1.9995395327334955",
+              "0.9987551082066827"
+            ],
+            "a": [
+              "1.9995395327334955",
+              "-0.9995423768450179"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 29.96,
+        "gain": 11.337,
+        "q": 1.2758,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005115333127883",
+              "-1.9988868633715289",
+              "0.9983827105485845"
+            ],
+            "a": [
+              "1.9988895531438686",
+              "-0.9988915540890329"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "home alone 3",
+    "language": "English",
+    "source": "Disc",
+    "overview": "9-year-old Alex Pruitt is home alone with the chicken pox. Turns out, due to a mix-up among nefarious spies, Alex was given a toy car concealing a top-secret microchip. Now Alex must fend off the spies as they try to break into his house to get it back.",
+    "rating": "PG",
+    "runtime": "102",
+    "collection": {
+      "id": 9888,
+      "name": "Home Alone Collection",
+      "poster_path": "/zYPsleQJo1n1rBPlecJBRb3iwSO.jpg",
+      "backdrop_path": "/tpmfRWL1ecFxFOOeqvp6hDf41ac.jpg"
+    },
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "theMovieDB": "9714",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Alone%203%20%281997%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "69579de36f80c2fac9bdcbc6be55ee6a13d8b780ee1f3cce496abeff319d4a0a",
+    "created_at": 1798516616,
+    "updated_at": 1798516616,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +22 dB at 25 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Home Sweet Home Alone",
+    "year": "2021",
+    "audioTypes": [
+      "DD+ Atmos"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 13.59,
+        "gain": 25.147,
+        "q": 0.4868,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0014411677021144",
+              "-1.9991126049445893",
+              "0.9976748003354079"
+            ],
+            "a": [
+              "1.9991141935176218",
+              "-0.9991143794644899"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 20.66,
+        "gain": 11.352,
+        "q": 2.0542,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002195132001515",
+              "-1.9995230961720234",
+              "0.9993070967541511"
+            ],
+            "a": [
+              "1.9995243775693694",
+              "-0.9995253285569563"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "home sweet home alone",
+    "language": "English",
+    "source": "Disc",
+    "overview": "After being left at home by himself for the holidays, 10-year-old Max Mercer must work to defend his home from a married couple who tries to steal back a valuable heirloom.",
+    "rating": "PG",
+    "runtime": "93",
+    "genres": [
+      "Family",
+      "Comedy"
+    ],
+    "theMovieDB": "654974",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/H/Home%20Sweet%20Home%20Alone%20%282021%29%20DD%2B%20Atmos%20heatmap.png"
+    ],
+    "digest": "f01836c2ae261fa0993bbcd6d665d7a238a302bdce333b9d6a6aac7790f85171",
+    "created_at": 1798516589,
+    "updated_at": 1798516589,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +25 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Kase-san and Morning Glories",
+    "year": "2018",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 25.52,
+        "gain": 2.168,
+        "q": 2.8718,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000364808823634",
+              "-1.9994509079114817",
+              "0.9994175868313803"
+            ],
+            "a": [
+              "1.9994512568923806",
+              "-0.999453718732844"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 32.36,
+        "gain": 15.501,
+        "q": 0.7455,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.001311077118518",
+              "-1.9981767910502415",
+              "0.9968766526068601"
+            ],
+            "a": [
+              "1.9981813422989263",
+              "-0.9981831784766936"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 34.09,
+        "gain": 2.015,
+        "q": 5.9005,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000022228131277",
+              "-1.9996382247548008",
+              "0.9996215860683659"
+            ],
+            "a": [
+              "1.9996388033806645",
+              "-0.9996432355737798"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "あさがおと加瀬さん。",
+    "sortTitle": "kase-san and morning glories",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Yamada may be shy and rather clumsy, but the flower gardens at her school have always brought her happiness. Suddenly, a different sort of beauty catches her eye—the vivacious track star, Kase-san. Although the two girls don't seem to have much in common, they soon start a romance where each must learn an important lesson in tending their budding relationship. Can the two girls, so different from each other, learn how to make their first love blossom?",
+    "runtime": "58",
+    "genres": [
+      "Romance",
+      "Animation"
+    ],
+    "theMovieDB": "515295",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/K/Kase-san%20and%20Morning%20Glories%20%282018%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/K/Kase-san%20and%20Morning%20Glories%20%282018%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "eaf8e47777e8c3783d520f67e4d97520061d920a71d18997c0985fabfbf57d33",
+    "created_at": 1798516840,
+    "updated_at": 1798516840,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +20 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Les Misérables",
+    "year": "2012",
+    "audioTypes": [
+      "DTS-HD MA 7.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 26.63,
+        "gain": 5.603,
+        "q": 1.2835,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000220314537603",
+              "-1.99884176894166",
+              "0.9986256460413845"
+            ],
+            "a": [
+              "1.9988427652388805",
+              "-0.9988449642817671"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "les misérables",
+    "language": "English",
+    "source": "Disc",
+    "overview": "An adaptation of the successful stage musical based on Victor Hugo's classic novel set in 19th-century France. Jean Valjean, a man imprisoned for stealing bread, must flee a relentless policeman named Javert. The pursuit consumes both men's lives, and soon Valjean finds himself in the midst of the student revolutions in France.",
+    "rating": "PG-13",
+    "runtime": "158",
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "theMovieDB": "82695",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Les%20Mis%C3%A9rables%20%282012%29%20DTS-HD%20MA%207.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Les%20Mis%C3%A9rables%20%282012%29%20DTS-HD%20MA%207.1%20heatmap.png"
+    ],
+    "digest": "8569b1313351cb96b3067474f6a6d53f3f7ec3e5081b2b6a484f38e3f8bae01b",
+    "created_at": 1798513891,
+    "updated_at": 1798513891,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Life of Brian",
+    "year": "1979",
+    "audioTypes": [
+      "LPCM 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 19.9,
+        "gain": 20.301,
+        "q": 1.3425,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0006007617921047",
+              "-1.9994562942545169",
+              "0.9988609891747364"
+            ],
+            "a": [
+              "1.999458759067935",
+              "-0.9994592861534223"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 39.61,
+        "gain": 7.835,
+        "q": 1.1167,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.001082120190143",
+              "-1.9985156037807692",
+              "0.9974401995137998"
+            ],
+            "a": [
+              "1.9985156037807692",
+              "-0.9985223197039429"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "life of brian",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Brian Cohen is an average young Jewish man, but through a series of ridiculous events, he gains a reputation as the Messiah. When he's not dodging his followers or being scolded by his shrill mother, the hapless Brian has to contend with the pompous Pontius Pilate and acronym-obsessed members of a separatist movement. Rife with Monty Python's signature absurdity, the tale finds Brian's life paralleling Biblical lore, albeit with many more laughs.",
+    "rating": "R",
+    "runtime": "94",
+    "genres": [
+      "Comedy"
+    ],
+    "theMovieDB": "583",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Life%20of%20Brian%20%281979%29%20LPCM%205.1%20heatmap.png"
+    ],
+    "digest": "6af38cb7e705b089601f7c8ef79aa8454199a2cebc45b505e74b0ad94f2bca0a",
+    "created_at": 1798516627,
+    "updated_at": 1798516627,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +17 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Look Back",
+    "year": "2024",
+    "audioTypes": [
+      "AAC 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 15.3,
+        "gain": 6.911,
+        "q": 0.4422,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0009241524455723",
+              "-1.9984788844062076",
+              "0.9975557339656199"
+            ],
+            "a": [
+              "1.9984788844062076",
+              "-0.9984798864111923"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 45.9,
+        "gain": 8.637,
+        "q": 1.4899,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005083639760783",
+              "-1.998418540906647",
+              "0.9979250030112997"
+            ],
+            "a": [
+              "1.9984232114487257",
+              "-0.9984286964452995"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ルックバック",
+    "sortTitle": "look back",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+    "rating": "NR",
+    "runtime": "58",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "theMovieDB": "1244492",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Look%20Back%20%282024%29%20AAC%205.1%20heatmap.png"
+    ],
+    "digest": "afafd5b1b89fddcf8fe45edfb636a00712f60b43e3e0c5da923693b47e43711f",
+    "created_at": 1798516644,
+    "updated_at": 1798516644,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +16 dB at 20 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Love Live! Sunshine!! The School Idol Movie: Over the Rainbow",
+    "year": "2019",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 13.93,
+        "gain": 17.059,
+        "q": 0.3542,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0013146728996734",
+              "-1.9984246378053896",
+              "0.9971121823493249"
+            ],
+            "a": [
+              "1.9984255909762725",
+              "-0.9984259020781154"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 29.53,
+        "gain": 10.272,
+        "q": 1.2078,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0004809112930266",
+              "-1.9988056728542556",
+              "0.9983315050671818"
+            ],
+            "a": [
+              "1.9988080112374693",
+              "-0.998810077976995"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ラブライブ! サンシャイン!! The School Idol Movie Over The Rainbow",
+    "sortTitle": "love live! sunshine!! the school idol movie: over the rainbow",
+    "language": "English",
+    "source": "Disc",
+    "overview": "After the idol group Aqours has won the final Love Live! contest, its remaining members prepare to enroll at a new school only to run into some unexpected trouble while the former members go missing on the way to their graduation trip. Separated, the girls begin to realize the value of their friendships as they attempt to find a solution to their various crises.",
+    "runtime": "100",
+    "genres": [
+      "Music",
+      "Animation",
+      "Comedy"
+    ],
+    "theMovieDB": "529589",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20Sunshine%21%21%20The%20School%20Idol%20Movie_%20Over%20the%20Rainbow%20%282019%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20Sunshine%21%21%20The%20School%20Idol%20Movie_%20Over%20the%20Rainbow%20%282019%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "7e6cf9de4cb45429da5204bb074f01719eaf15c9a80e02f3025993ce7da39399",
+    "created_at": 1798516416,
+    "updated_at": 1798516416,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +20 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Love Live! The School Idol Movie",
+    "year": "2015",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 23.22,
+        "gain": 3.993,
+        "q": 5.0117,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000703081728468",
+              "-1.9997567509915808",
+              "0.9996887521662703"
+            ],
+            "a": [
+              "1.9997567509915808",
+              "-0.9997590603391171"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 37.44,
+        "gain": 12.213,
+        "q": 1.0041,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0008771703477921",
+              "-1.9982767919219633",
+              "0.9974117398644444"
+            ],
+            "a": [
+              "1.9982813659477543",
+              "-0.9982843361864461"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ラブライブ！The School Idol Movie",
+    "sortTitle": "love live! the school idol movie",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Although μ's, the defending champions of the school idol tournament, plans to dissolve their group after the graduation of their senior members, they receive news that leads them to holding a concert event! The 9 girls continue to learn and grow in this new and unfamiliar world. What is the last thing that these girls can do as school idols? With the clock ticking, what kind of meaning will the μ's members find in performing the most exciting live performance?",
+    "runtime": "99",
+    "genres": [
+      "Animation",
+      "Music",
+      "Comedy"
+    ],
+    "theMovieDB": "333623",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20The%20School%20Idol%20Movie%20%282015%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Love%20Live%21%20The%20School%20Idol%20Movie%20%282015%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "5071fb8e0898de85bedafc31ac2aa84bbc348bcf172c70c2a373b36cbbb31a55",
+    "created_at": 1798516424,
+    "updated_at": 1798516424,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +14 dB at 25 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Lupin the 3rd: Goemon's Blood Spray",
+    "year": "2017",
+    "audioTypes": [
+      "AAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 21.22,
+        "gain": 11.523,
+        "q": 0.8937,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005253065726498",
+              "-1.9988828691947726",
+              "0.998361304942172"
+            ],
+            "a": [
+              "1.9988842438071475",
+              "-0.9988852369024469"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "LUPIN THE IIIRD 血煙の石川五ェ門",
+    "sortTitle": "lupin the 3rd: goemon's blood spray",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "A yakuza boss hires Goemon Ishikawa, a modern day samurai, to protect him aboard his cruise ship casino. Everything goes sideways when the famous thief, Lupin the Third, tries to rob the vessel. Lupin's being hunted by a powerful and mysterious man: the so called “Ghost of Bermuda.” With Goemon's employer dead in the ensuing chaos, his honor is at stake, and the only way to preserve it is with blood. But this opponent is like no other, and to make things right, Goemon may need to sharpen not only his sword, but himself as well!",
+    "runtime": "54",
+    "collection": {
+      "id": 754601,
+      "name": "Lupin the IIIrd Collection",
+      "poster_path": "/l6yAOuDW9vzGFWqlnPHzX8gp8CG.jpg",
+      "backdrop_path": "/axNjmTvbS70XmuRXklu5s60vyGz.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "theMovieDB": "456611",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%203rd_%20Goemon%27s%20Blood%20Spray%20%282017%29%20AAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%203rd_%20Goemon%27s%20Blood%20Spray%20%282017%29%20AAC%202.0%20heatmap.png"
+    ],
+    "digest": "9ac92bcc007c3cfb1993c413b253872f49c8363713e172630d0178c9d9c7d802",
+    "created_at": 1798516662,
+    "updated_at": 1798516662,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Lupin the IIIrd: Fujiko's Lie",
+    "year": "2019",
+    "audioTypes": [
+      "LPCM 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 20.87,
+        "gain": -13.848,
+        "q": 5.2187,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9997686101276467",
+              "-1.999417447218446",
+              "0.9996507023362448"
+            ],
+            "a": [
+              "1.999417447218446",
+              "-0.9994193124638915"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 27.58,
+        "gain": 22.212,
+        "q": 0.5574,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0022151275818845",
+              "-1.9982863796660244",
+              "0.9960829453287131"
+            ],
+            "a": [
+              "1.998291773072515",
+              "-0.9982926795041066"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 43.94,
+        "gain": -3.828,
+        "q": 1.3075,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9995120581218275",
+              "-1.9972537533668728",
+              "0.997749954523776"
+            ],
+            "a": [
+              "1.9972537533668728",
+              "-0.9972620126456037"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "altTitle": "LUPIN THE IIIRD 峰不二子の嘘",
+    "sortTitle": "lupin the iiird: fujiko's lie",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Fujiko Mine, the devastating femme fatale whose only loyalty is to her desire, befriends a young boy whose late father hid away a fortune.  A killer is on the boy's trail and it's up to Fujiko to stop him: but where do her interests really lie?",
+    "runtime": "58",
+    "collection": {
+      "id": 754601,
+      "name": "Lupin the IIIrd Collection",
+      "poster_path": "/l6yAOuDW9vzGFWqlnPHzX8gp8CG.jpg",
+      "backdrop_path": "/axNjmTvbS70XmuRXklu5s60vyGz.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Crime",
+      "Action",
+      "Drama"
+    ],
+    "theMovieDB": "587870",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%20IIIrd_%20Fujiko%27s%20Lie%20%282019%29%20LPCM%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/L/Lupin%20the%20IIIrd_%20Fujiko%27s%20Lie%20%282019%29%20LPCM%202.0%20heatmap.png"
+    ],
+    "digest": "b44bf4eade4cce0d13047a4f4f2aee38413759bc79e59f0209bdc62abb2653e5",
+    "created_at": 1798516669,
+    "updated_at": 1798516669,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +14 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Macross Frontier: The False Songstress",
+    "year": "2009",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 10.66,
+        "gain": 12.643,
+        "q": 0.9597,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002705512300922",
+              "-1.999494271954786",
+              "0.9992247283451907"
+            ],
+            "a": [
+              "1.999494658243623",
+              "-0.9994948932864454"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "劇場版 マクロスF 虚空歌姫 ~イツワリノウタヒメ~",
+    "sortTitle": "macross frontier: the false songstress",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Half retelling of the original Frontier series, half new story. Conspiracies arise within the Frontier government when Sheryl Nome arrives to the colonial fleet for her concert and is soon marked as a spy for Galaxy while childhood friends, Alto Saotome and Ranka Lee both try to achieve their dreams as the battle between Frontier and the Vajra draws closer.",
+    "runtime": "120",
+    "collection": {
+      "id": 97462,
+      "name": "Macross Frontier Collection",
+      "poster_path": "/5ltrULudYAiK8taxxLmfMeDMOsz.jpg",
+      "backdrop_path": "/n6eso1OB5ZDGUtARJcQ7MqXBbyP.jpg"
+    },
+    "genres": [
+      "Drama",
+      "Romance",
+      "Animation",
+      "Science Fiction"
+    ],
+    "theMovieDB": "48625",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20False%20Songstress%20%282009%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20False%20Songstress%20%282009%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "5b7f15a623d356ab2c16887fc1d3e1e8ab9ea34648dbdecc34bd0ebd9f78d98f",
+    "created_at": 1798516432,
+    "updated_at": 1798516432,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Macross Frontier: The Wings of Farewell",
+    "year": "2011",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 13.84,
+        "gain": 12.451,
+        "q": 1.2125,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002737434020907",
+              "-1.999477029993005",
+              "0.9992049663659252"
+            ],
+            "a": [
+              "1.9994776695850436",
+              "-0.9994780701759777"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "劇場版 マクロスF 恋離飛翼 ～サヨナラノツバサ～",
+    "sortTitle": "macross frontier: the wings of farewell",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Picking up from where the previous movie left off, Ranka's star career flourishes while Sheryl's health rapidly deteriorates after collapsing during a live performance. At the same time, separate factions are maneuvering behind the scenes seeking to control the Vajra horde by utilizing the singing abilities of the two songstresses. As the entire Macross Frontier fleet begins to wage its final war on the Vajra, Alto finally makes a choice between Ranka and Sheryl.",
+    "runtime": "115",
+    "collection": {
+      "id": 97462,
+      "name": "Macross Frontier Collection",
+      "poster_path": "/5ltrULudYAiK8taxxLmfMeDMOsz.jpg",
+      "backdrop_path": "/n6eso1OB5ZDGUtARJcQ7MqXBbyP.jpg"
+    },
+    "genres": [
+      "Action",
+      "Animation",
+      "Romance",
+      "Science Fiction"
+    ],
+    "theMovieDB": "60964",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Macross%20Frontier_%20The%20Wings%20of%20Farewell%20%282011%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "825cc909d309652a2f0f4879839b7d953ea35173513f7da493d752b7f67c7ba7",
+    "created_at": 1798516442,
+    "updated_at": 1798516442,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Mahjong Nights",
+    "year": "2021",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 19.44,
+        "gain": -6.891,
+        "q": 2.637,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9999033722632948",
+              "-1.9994100806361321",
+              "0.9995077968188907"
+            ],
+            "a": [
+              "1.9994094216893845",
+              "-0.9994118280289336"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 32.54,
+        "gain": 8.669,
+        "q": 1.598,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003370056437257",
+              "-1.998956976363032",
+              "0.9986274378191525"
+            ],
+            "a": [
+              "1.9989593337433458",
+              "-0.9989620860825645"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "mahjong nights",
+    "language": "Chinese",
+    "source": "Disc",
+    "overview": "Alexa witnesses a simple mahjong night turned bloody when all the player's dark secrets are discovered - including Alexa's illicit affair with her stepfather.",
+    "runtime": "111",
+    "genres": [
+      "Drama"
+    ],
+    "theMovieDB": "873492",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Mahjong%20Nights%20%282021%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/Mahjong%20Nights%20%282021%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "bdb897e36e4c48767e4eb5e92d411aae70233e40474937675d2f7a73dc77bd44",
+    "created_at": 1798516713,
+    "updated_at": 1798516713,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +15 dB at 25 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "My Neighbor Totoro",
+    "year": "1988",
+    "audioTypes": [
+      "FLAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 50.57,
+        "gain": 4.799,
+        "q": 0.4988,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0009183352228104",
+              "-1.994225851934633",
+              "0.9933219154649263"
+            ],
+            "a": [
+              "1.9942289080254068",
+              "-0.9942371945969629"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 52.61,
+        "gain": 1.971,
+        "q": 3.1055,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000063575422351",
+              "-1.998940993697928",
+              "0.9988906922554013"
+            ],
+            "a": [
+              "1.9989423411082334",
+              "-0.9989529202674466"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "となりのトトロ",
+    "sortTitle": "my neighbor totoro",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her.",
+    "rating": "G",
+    "runtime": "86",
+    "genres": [
+      "Fantasy",
+      "Animation",
+      "Family"
+    ],
+    "theMovieDB": "8392",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/My%20Neighbor%20Totoro%20%281988%29%20FLAC%202.0.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/M/My%20Neighbor%20Totoro%20%281988%29%20FLAC%202.0%20heatmap.png"
+    ],
+    "digest": "1c0d1b315e0e046e579fd556de9839d0005457e9007fb0f2c45f5a8dfd604fdd",
+    "created_at": 1798516704,
+    "updated_at": 1798516704,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Not the Messiah (He's a Very Naughty Boy)",
+    "year": "2010",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 56.0,
+        "gain": 5.771,
+        "q": 1.2932,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0004746389731334",
+              "-1.9975882615538412",
+              "0.9971323271327596"
+            ],
+            "a": [
+              "1.9975928013678341",
+              "-0.9976024262919001"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 14.85,
+        "gain": 9.438,
+        "q": 1.8561,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001442423210123",
+              "-1.9995999134734692",
+              "0.9994572972011121"
+            ],
+            "a": [
+              "1.9996004522118602",
+              "-0.9996010007837338"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 22.02,
+        "gain": 7.979,
+        "q": 5.9205,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001157716712865",
+              "-1.9998441575444843",
+              "0.9997304627868147"
+            ],
+            "a": [
+              "1.9998441575444843",
+              "-0.9998462344581013"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "not the messiah (he's a very naughty boy)",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Not The Messiah (He's a Very Naughty Boy) is a comic oratorio based on Monty Python's Life of Brian, which retells the tragic tale of Mandy, impregnated by a Roman soldier, giving birth to Brian, a reluctant revolutionary of the People's Front of Judea who falls in love with Judith, gets mistaken for a Messiah and is arrested by the Romans and sentenced to be crucified. It ranges in reference from Handel, through a naughty Mozart duet, to the Festival of Nine Carols, Bob Dylan, and the classic finale \"Always Look on the Bright Side of Life\".",
+    "rating": "PG",
+    "runtime": "92",
+    "genres": [
+      "Comedy",
+      "Music",
+      "History"
+    ],
+    "theMovieDB": "38877",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/N/Not%20the%20Messiah%20%28He%27s%20a%20Very%20Naughty%20Boy%29%20%282010%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/N/Not%20the%20Messiah%20%28He%27s%20a%20Very%20Naughty%20Boy%29%20%282010%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "c657c6d02c87e29614b28e5b1b1ce39b0f1d460f6533d6cfbc143a8d98549793",
+    "created_at": 1798516728,
+    "updated_at": 1798516728,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "One Piece Film: Strong World",
+    "year": "2010",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 22.65,
+        "gain": 20.811,
+        "q": 0.5167,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.001823371169261",
+              "-1.9984211097245643",
+              "0.9966050144540368"
+            ],
+            "a": [
+              "1.9984244163089189",
+              "-0.9984250790389425"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 81.48,
+        "gain": -3.668,
+        "q": 1.0519,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9994622689507792",
+              "-1.9943526316481626",
+              "0.9949133239631175"
+            ],
+            "a": [
+              "1.9943465990680542",
+              "-0.9943816254940054"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ONE PIECE FILM STRONG WORLD",
+    "sortTitle": "one piece film: strong world",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "20 years after his escape from Impel Down, the legendary pirate Shiki, the Golden Lion, reappears causing massive upheaval to the Marines. During his long seclusion, he was able to come up with a scheme to bring the World Government to his knees. On his way to execute the plan, Shiki crosses paths with the Straw Hat Pirates and becomes so impressed with Nami's knowledge of meteorology that he abducts her to forcedly enlist her into his crew. Luffy and the gang end up on a strange land populated with monstrous beasts as they desperately search for Shiki and Nami.",
+    "runtime": "116",
+    "collection": {
+      "id": 23456,
+      "name": "One Piece Collection",
+      "poster_path": "/89eVIW6qPr2x6DrsphrqKQAoMRM.jpg",
+      "backdrop_path": "/3RqSKjokWlXyTBUt3tcR9CrOG57.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "theMovieDB": "41498",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece%20Film_%20Strong%20World%20%282010%29%20DD%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece%20Film_%20Strong%20World%20%282010%29%20DD%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "0fd3c5b55dd1999cfe774949a25bf772d463895856bd34749a7dd9e66d7548e9",
+    "created_at": 1798513962,
+    "updated_at": 1798513962,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "One Piece: Baron Omatsuri and the Secret Island",
+    "year": "2005",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 8.74,
+        "gain": 18.186,
+        "q": 1.0097,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003104253906607",
+              "-1.9996638704884875",
+              "0.9993543771007297"
+            ],
+            "a": [
+              "1.999664279066755",
+              "-0.9996643939131231"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 27.63,
+        "gain": 15.97,
+        "q": 0.8068,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0010679107016927",
+              "-1.9985807889186291",
+              "0.997521072706008"
+            ],
+            "a": [
+              "1.998584234546947",
+              "-0.9985855377793826"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ワンピース the movie オマツリ男爵と秘密の島",
+    "sortTitle": "one piece: baron omatsuri and the secret island",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "The Straw Hats visit a recreational island, run by Baron Omatsuri, who asks them to complete a series of ordeals if they wish to stay on the island. Luffy accepts and the Straw Hats work together to complete them, but as the island's mysteries unfold, their lives and friendships are put to the test. It's up to Luffy to stop the Baron's plot and keep his crew together.",
+    "runtime": "91",
+    "collection": {
+      "id": 23456,
+      "name": "One Piece Collection",
+      "poster_path": "/89eVIW6qPr2x6DrsphrqKQAoMRM.jpg",
+      "backdrop_path": "/3RqSKjokWlXyTBUt3tcR9CrOG57.jpg"
+    },
+    "genres": [
+      "Action",
+      "Animation",
+      "Comedy",
+      "Adventure",
+      "Fantasy"
+    ],
+    "theMovieDB": "44729",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece_%20Baron%20Omatsuri%20and%20the%20Secret%20Island%20%282005%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece_%20Baron%20Omatsuri%20and%20the%20Secret%20Island%20%282005%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "087313e34782918b5e883589d227ea2e60e81214b2bd655390c1d18e02f9b54f",
+    "created_at": 1798516736,
+    "updated_at": 1798516736,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +14 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Professor Layton and the Eternal Diva",
+    "year": "2009",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 7.3,
+        "gain": 24.908,
+        "q": 0.3754,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0009925444839936",
+              "-1.999378264327536",
+              "0.9983866770995095"
+            ],
+            "a": [
+              "1.9993787157536917",
+              "-0.9993787701573473"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 48.57,
+        "gain": 3.579,
+        "q": 4.0058,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001646007918306",
+              "-1.999344285967023",
+              "0.9991897873038763"
+            ],
+            "a": [
+              "1.999344285967023",
+              "-0.9993543880957068"
+            ]
+          }
+        }
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 59.23,
+        "gain": -1.948,
+        "q": 4.8194,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.999909652654827",
+              "-1.9990855620719394",
+              "0.9991909306245028"
+            ],
+            "a": [
+              "1.9990855620719394",
+              "-0.9991005832793297"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "altTitle": "レイトン教授と永遠の歌姫",
+    "sortTitle": "professor layton and the eternal diva",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Archeologist and avid puzzle solver Professor Layton and his assistant Luke are caught up in an adventure when a masked figure steals an entire opera house and forces those in attendance to play a high-stakes game. The winner will receive eternal life, but it could mean death for the losers.",
+    "runtime": "99",
+    "genres": [
+      "Family",
+      "Animation",
+      "Mystery"
+    ],
+    "theMovieDB": "41066",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Professor%20Layton%20and%20the%20Eternal%20Diva%20%282009%29%20DD%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Professor%20Layton%20and%20the%20Eternal%20Diva%20%282009%29%20DD%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "eb58d0aae5b972f2148231d0517b44816f2397504ff502cbd5978ef3c020a194",
+    "created_at": 1798516905,
+    "updated_at": 1798516905,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Promare",
+    "year": "2019",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 27.16,
+        "gain": 9.518,
+        "q": 0.885,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005576504471305",
+              "-1.9984702371271021",
+              "0.9979180479709083"
+            ],
+            "a": [
+              "1.9984720549942483",
+              "-0.9984738805508928"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "プロメア",
+    "sortTitle": "promare",
+    "language": "English",
+    "source": "Disc",
+    "overview": "Galo and the Burning Rescue Fire Department face off against BURNISH, a group of mutants who are able to control and wield flames, and the fire disaster they have unleashed on Earth.",
+    "runtime": "111",
+    "collection": {
+      "id": 1420678,
+      "name": "Promare Collection",
+      "poster_path": "/du5uNQpfxcXn01BTZ4Zmo95wfN5.jpg",
+      "backdrop_path": null
+    },
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "theMovieDB": "553600",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Promare%20%282019%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Promare%20%282019%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "3e3394f22a8bf851dddb5d36e594b0a693196042da0475c4c887208c43721021",
+    "created_at": 1798507714,
+    "updated_at": 1798507714,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Radio",
+    "year": "2003",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 10.17,
+        "gain": 22.157,
+        "q": 1.51,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000300895372396",
+              "-1.9997662074984308",
+              "0.999466898237157"
+            ],
+            "a": [
+              "1.9997669386877668",
+              "-0.9997670624202162"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 18.06,
+        "gain": 10.224,
+        "q": 1.4983,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000491470563237",
+              "-1.999560746010192",
+              "0.9990706723222038"
+            ],
+            "a": [
+              "1.999560746010192",
+              "-0.9995621428854408"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "radio",
+    "language": "English",
+    "source": "Disc",
+    "overview": "In the racially divided town of Anderson, South Carolina in 1976, football coach Harold Jones spots a mentally disabled African-American young man nicknamed Radio near his practice field and is inspired to befriend him. Soon, Radio is Jones' loyal assistant, and he becomes a student at T.L. Hanna High School. But things start to sour when Coach Jones begins taking guff from parents and fans who feel that his devotion to Radio is getting in the way of the team's quest for a championship.",
+    "rating": "PG",
+    "runtime": "109",
+    "genres": [
+      "Drama"
+    ],
+    "theMovieDB": "13920",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/R/Radio%20%282003%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "a3d496a5dc726349216699a68f188bbf397894b5516ffe0534e0ca53fdddff29",
+    "created_at": 1798516518,
+    "updated_at": 1798516518,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Sailor Moon SuperS: The Movie - Black Dream Hole",
+    "year": "1995",
+    "audioTypes": [
+      "AAC 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 10.71,
+        "gain": 25.886,
+        "q": 0.5209,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0010981518728488",
+              "-1.9993602530905812",
+              "0.9982642809720323"
+            ],
+            "a": [
+              "1.9993612876228386",
+              "-0.9993613983126236"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 13.44,
+        "gain": 12.627,
+        "q": 1.8265,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0003816665559064",
+              "-1.9997664372250474",
+              "0.9993855443560127"
+            ],
+            "a": [
+              "1.9997664372250474",
+              "-0.9997672109119192"
+            ]
+          }
+        }
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 39.87,
+        "gain": -3.103,
+        "q": 3.1151,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9998496479228682",
+              "-1.998992180431177",
+              "0.9991493385103303"
+            ],
+            "a": [
+              "1.998992180431177",
+              "-0.9989989864331985"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "altTitle": "劇場版 美少女戦士セーラームーンSuperS セーラー9戦士集結！ブラック・ドリーム・ホールの奇跡",
+    "sortTitle": "sailor moon supers: the movie - black dream hole",
+    "language": "English",
+    "source": "Disc",
+    "overview": "The wicked Badiyanu has come to capture all Earth's children to gain enough power to absorb the planet in her Black Dream Hole. The Black Dream Hole is in Badiyanu's castle and absorbs the dream energy from children. The more children Badiyanu kidnaps, the larger the dream hole gets. The Sailor Team must save Earth's children and prevent the Black Dream Hole from enveloping the entire planet!",
+    "runtime": "60",
+    "collection": {
+      "id": 263101,
+      "name": "Sailor Moon Collection",
+      "poster_path": "/hd2NXC0bPQ7NGxlXG9EEeRlnPne.jpg",
+      "backdrop_path": "/w1t3H5A9XPaBUZGCo7J73onIpdY.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Action"
+    ],
+    "theMovieDB": "28460",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Sailor%20Moon%20SuperS_%20The%20Movie%20-%20Black%20Dream%20Hole%20%281995%29%20AAC%202.0%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Sailor%20Moon%20SuperS_%20The%20Movie%20-%20Black%20Dream%20Hole%20%281995%29%20AAC%202.0%20%282%29%20heatmap.png"
+    ],
+    "digest": "d351b7fcd50b2e46e4312e8e87aea3ac77c22e97889219ca88534b94e4335ea5",
+    "created_at": 1798516859,
+    "updated_at": 1798516859,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +17 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "Suzume",
+    "year": "2022",
+    "audioTypes": [
+      "AAC 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 13.8,
+        "gain": 3.273,
+        "q": 2.2255,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000769051056457",
+              "-1.9996630893339407",
+              "0.9995869998756377"
+            ],
+            "a": [
+              "1.9996630893339407",
+              "-0.9996639049812835"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 7.96,
+        "gain": 20.712,
+        "q": 0.7409,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0004445794553085",
+              "-1.9996121845956043",
+              "0.9991684991851373"
+            ],
+            "a": [
+              "1.999612590433951",
+              "-0.9996126728020989"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "すずめの戸締まり",
+    "sortTitle": "suzume",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Suzume, 17, lost her mother as a little girl. On her way to school, she meets a mysterious young man. But her curiosity unleashes a calamity that endangers the entire population of Japan, and so Suzume embarks on a journey to set things right.",
+    "rating": "PG",
+    "runtime": "122",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Adventure",
+      "Fantasy"
+    ],
+    "theMovieDB": "916224",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Suzume%20%282022%29%20AAC%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/S/Suzume%20%282022%29%20AAC%205.1%20heatmap.png"
+    ],
+    "digest": "4439ac961fd4f7f5a6b9e071c31c819614966f0e482d0d9ed8f2a5a326d74234",
+    "created_at": 1798511762,
+    "updated_at": 1798511762,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "The Disappearance of Haruhi Suzumiya",
+    "year": "2010",
+    "audioTypes": [
+      "TrueHD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 26.27,
+        "gain": 7.025,
+        "q": 0.7439,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0004706932326926",
+              "-1.9981104107263274",
+              "0.9976441428943132"
+            ],
+            "a": [
+              "1.9981116378904182",
+              "-0.9981136089629149"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 32.13,
+        "gain": 5.363,
+        "q": 5.024,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0001312631919406",
+              "-1.9996882324067673",
+              "0.9995613907371012"
+            ],
+            "a": [
+              "1.9996882324067673",
+              "-0.9996926539290417"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "altTitle": "涼宮ハルヒの消失",
+    "sortTitle": "disappearance of haruhi suzumiya",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "A week before Christmas, Kyon wakes up in a world where the SOS Brigade doesn't exist. Mikuru and Yuki don't recognize him, and Haruhi and Itsuki seem to have vanished.",
+    "rating": "PG-13",
+    "runtime": "162",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Mystery",
+      "Drama"
+    ],
+    "theMovieDB": "36865",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Disappearance%20of%20Haruhi%20Suzumiya%20%282010%29%20TrueHD%205.1%20heatmap.png"
+    ],
+    "digest": "29658985faf8b96966646775f3e20b4e3ad0733a6f19e597634efa29759efea3",
+    "created_at": 1798516559,
+    "updated_at": 1798516559,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "The Hebrew Hammer",
+    "year": "2003",
+    "audioTypes": [
+      "MP3 2.0"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 16.25,
+        "gain": 14.851,
+        "q": 0.6849,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0006843642388061",
+              "-1.9989862045436788",
+              "0.9983044984529661"
+            ],
+            "a": [
+              "1.9989872931819008",
+              "-0.9989877740535501"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 21.39,
+        "gain": -0.736,
+        "q": 5.9815,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9999950006254923",
+              "-1.9997590058883539",
+              "0.9997658836575485"
+            ],
+            "a": [
+              "1.9997589228363182",
+              "-0.9997609673350769"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "hebrew hammer",
+    "language": "English",
+    "source": "Disc",
+    "overview": "When a psychotic Santa tries to destroy Chanukah by hypnotizing Jewish children with bootlegged copies of the Christmas classic \"It's a Wonderful Life,\" it's up to the Hebrew Hammer to save the day. Together with Mohammed, head of the Kwanzaa Liberation Front, the Hammer takes no prisoners in his quest to hunt down the renegade Santa and make the holiday season safe for all.",
+    "runtime": "81",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "theMovieDB": "19187",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hebrew%20Hammer%20%282003%29%20MP3%202.0%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Hebrew%20Hammer%20%282003%29%20MP3%202.0%20%282%29%20heatmap.png"
+    ],
+    "digest": "f8f19f5d2beb1d29e23492bbc65dc4365a588566e9e3e26b85108b75ed5ab391",
+    "created_at": 1798516867,
+    "updated_at": 1798516867,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "The Legend of Hei",
+    "year": "2019",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 16.9,
+        "gain": -6.222,
+        "q": 3.4612,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.999883103613596",
+              "-1.9995416683298273",
+              "0.9996597878990281"
+            ],
+            "a": [
+              "1.9995416683298273",
+              "-0.9995428915126241"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 21.2,
+        "gain": 8.054,
+        "q": 0.9027,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.000359761473799",
+              "-1.9987795454420156",
+              "0.9984228429322098"
+            ],
+            "a": [
+              "1.9987804698000242",
+              "-0.9987816800479999"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "罗小黑战记",
+    "sortTitle": "legend of hei",
+    "language": "Chinese",
+    "source": "Disc",
+    "overview": "When cat spirit Luo Xiaohei's home is deforested by humans, he must find a new one. He runs into a group of other spirit creatures who take him under their wing with dreams of reconquering the land they say is rightfully theirs. However, they run into a human known as Wuxian who separates Luo Xiaohei from the other spirits and the two go on a journey, with the cat spirit learning to control his abilities as well as forming his own thoughts on whether or not he should ally with the spirits or the humans.",
+    "rating": "PG",
+    "runtime": "102",
+    "collection": {
+      "id": 1444577,
+      "name": "The Legend of Hei Collection",
+      "poster_path": "/iyYCrdcQB1Sq4xBvdS1A8qAYTn7.jpg",
+      "backdrop_path": "/3Xd6oe4dDGuml5DiDpJLRDRD4By.jpg"
+    },
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "theMovieDB": "620249",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Legend%20of%20Hei%20%282019%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Legend%20of%20Hei%20%282019%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "1f38b24e5170c78116479aa1e7ccb87a86acc8ca2c85e53be80ad88832c58732",
+    "created_at": 1798514087,
+    "updated_at": 1798514087,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "The Naked Gun: From the Files of Police Squad!",
+    "year": "1988",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 22.44,
+        "gain": 22.708,
+        "q": 0.6995,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0014731512174526",
+              "-1.9989041417389897",
+              "0.9974389580930405"
+            ],
+            "a": [
+              "1.9989078338519126",
+              "-0.9989084171975707"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 32.69,
+        "gain": 0.491,
+        "q": 5.814,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000052645425621",
+              "-1.9996326508346403",
+              "0.9996320943649716"
+            ],
+            "a": [
+              "1.9996327802134617",
+              "-0.9996372295287121"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "PeakingEQ",
+        "freq": 41.71,
+        "gain": 2.084,
+        "q": 3.7742,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000869518237279",
+              "-1.9993512162274323",
+              "0.9992717144349538"
+            ],
+            "a": [
+              "1.9993512162274323",
+              "-0.9993586662586819"
+            ]
+          }
+        }
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "naked gun: from the files of police squad!",
+    "language": "English",
+    "source": "Disc",
+    "overview": "When the bumbling Lieutenant Frank Drebin investigates events following the shooting of his partner, he stumbles upon an attempt to assassinate Queen Elizabeth II.",
+    "rating": "PG-13",
+    "runtime": "86",
+    "collection": {
+      "id": 37139,
+      "name": "The Naked Gun Collection",
+      "poster_path": "/5NEHozSumMyKCfkX7j8E3sEmXbk.jpg",
+      "backdrop_path": "/patl2k4AK0S6wVo1DwOp4nmvNLm.jpg"
+    },
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "theMovieDB": "37136",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Naked%20Gun_%20From%20the%20Files%20of%20Police%20Squad%21%20%281988%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Naked%20Gun_%20From%20the%20Files%20of%20Police%20Squad%21%20%281988%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "904b52ac1a77dd83316993e19969ce4f4c610e519078606a34174f323ee86882",
+    "created_at": 1798516880,
+    "updated_at": 1798516880,
+    "filterAuthor": "fryxxie",
+    "warning": [
+      "Big boost, +17 dB at 16 Hz. Start quiet."
+    ]
+  },
+  {
+    "title": "The Soloist",
+    "year": "2009",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "PeakingEQ",
+        "freq": 12.81,
+        "gain": -5.156,
+        "q": 5.202,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.99995146370891",
+              "-1.9997824567018594",
+              "0.9998316958522819"
+            ],
+            "a": [
+              "1.9997824567018594",
+              "-0.9997831595611919"
+            ]
+          }
+        }
+      },
+      {
+        "type": "LowShelf",
+        "freq": 25.63,
+        "gain": 4.912,
+        "q": 1.1872,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0002007102206005",
+              "-1.9987711410516726",
+              "0.998574162027962"
+            ],
+            "a": [
+              "1.998771946864135",
+              "-0.9987740664361006"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "sortTitle": "soloist",
+    "language": "English",
+    "source": "Disc",
+    "overview": "A Los Angeles journalist befriends a homeless Juilliard-trained musician, while looking for a new article for the paper.",
+    "rating": "PG-13",
+    "runtime": "117",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "theMovieDB": "17332",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Soloist%20%282009%29%20DD%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "66a4adcf0915f8a621c8f803b7caaebbc8dad0c069eeb1d17d62db4e3d9e0a95",
+    "created_at": 1798516908,
+    "updated_at": 1798516908,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "The Tale of The Princess Kaguya",
+    "year": "2013",
+    "audioTypes": [
+      "DD+ 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 32.46,
+        "gain": 1.658,
+        "q": 1.2659,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0000802699454954",
+              "-1.998396702592798",
+              "0.9983213941916345"
+            ],
+            "a": [
+              "1.9983971336811077",
+              "-0.9984012330488202"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "かぐや姫の物語",
+    "sortTitle": "tale of the princess kaguya",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+    "rating": "PG",
+    "runtime": "137",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "theMovieDB": "149871",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20%282%29.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/T/The%20Tale%20of%20The%20Princess%20Kaguya%20%282013%29%20DD%2B%205.1%20%282%29%20heatmap.png"
+    ],
+    "digest": "51cf1e0b8975c37a7091314b6c8bf09094376c5b53e570f53f9e90990b317950",
+    "created_at": 1798516920,
+    "updated_at": 1798516920,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  },
+  {
+    "title": "Whisper of the Heart",
+    "year": "1995",
+    "audioTypes": [
+      "DTS-HD MA 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 41.9,
+        "gain": 7.373,
+        "q": 1.1538,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.0005093335737385",
+              "-1.9980713094605898",
+              "0.9975734614712446"
+            ],
+            "a": [
+              "1.9980745948683603",
+              "-0.9980795096372127"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "耳をすませば",
+    "sortTitle": "whisper of the heart",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
+    "rating": "G",
+    "runtime": "111",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "theMovieDB": "37797",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/W/Whisper%20of%20the%20Heart%20%281995%29%20DTS-HD%20MA%205.1%20heatmap.png"
+    ],
+    "digest": "cbbb7eb60b8706b7be286a9bfb33420adcf8d3367467875f8a3be46fb1bf6116",
+    "created_at": 1798516933,
+    "updated_at": 1798516933,
+    "filterAuthor": "fryxxie",
+    "warning": []
+  }
+]
