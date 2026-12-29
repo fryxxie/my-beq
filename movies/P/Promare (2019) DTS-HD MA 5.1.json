@@ -56,6 +56,10 @@
     }
   ],
   "theMovieDB": "553600",
+  "images": [
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Promare%20%282019%29%20DTS-HD%20MA%205.1.png",
+    "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/P/Promare%20%282019%29%20DTS-HD%20MA%205.1%20heatmap.png"
+  ],
   "digest": "3e3394f22a8bf851dddb5d36e594b0a693196042da0475c4c887208c43721021",
   "created_at": 1798507714,
   "updated_at": 1798507714
