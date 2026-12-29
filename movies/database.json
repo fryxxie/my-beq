@@ -56,6 +56,92 @@
     "updated_at": 1798513891
   },
   {
+    "title": "One Piece Film: Strong World",
+    "year": "2010",
+    "audioTypes": [
+      "DD 5.1"
+    ],
+    "content_type": "film",
+    "author": "fryxxie",
+    "filters": [
+      {
+        "type": "LowShelf",
+        "freq": 22.65,
+        "gain": 20.811,
+        "q": 0.5167,
+        "biquads": {
+          "96000": {
+            "b": [
+              "1.001823371169261",
+              "-1.9984211097245643",
+              "0.9966050144540368"
+            ],
+            "a": [
+              "1.9984244163089189",
+              "-0.9984250790389425"
+            ]
+          }
+        },
+        "count": 1
+      },
+      {
+        "type": "LowShelf",
+        "freq": 81.48,
+        "gain": -3.668,
+        "q": 1.0519,
+        "biquads": {
+          "96000": {
+            "b": [
+              "0.9994622689507792",
+              "-1.9943526316481626",
+              "0.9949133239631175"
+            ],
+            "a": [
+              "1.9943465990680542",
+              "-0.9943816254940054"
+            ]
+          }
+        },
+        "count": 1
+      }
+    ],
+    "mv": "0",
+    "altTitle": "ONE PIECE FILM STRONG WORLD",
+    "sortTitle": "one piece film: strong world",
+    "language": "Japanese",
+    "source": "Disc",
+    "overview": "20 years after his escape from Impel Down, the legendary pirate Shiki, the Golden Lion, reappears causing massive upheaval to the Marines. During his long seclusion, he was able to come up with a scheme to bring the World Government to his knees. On his way to execute the plan, Shiki crosses paths with the Straw Hat Pirates and becomes so impressed with Nami's knowledge of meteorology that he abducts her to forcedly enlist her into his crew. Luffy and the gang end up on a strange land populated with monstrous beasts as they desperately search for Shiki and Nami.",
+    "runtime": "116",
+    "collection": {
+      "id": 23456,
+      "name": "One Piece Collection",
+      "poster_path": "/89eVIW6qPr2x6DrsphrqKQAoMRM.jpg",
+      "backdrop_path": "/3RqSKjokWlXyTBUt3tcR9CrOG57.jpg"
+    },
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 14,
+        "name": "Fantasy"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      }
+    ],
+    "theMovieDB": "41498",
+    "images": [
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece%20Film_%20Strong%20World%20%282010%29%20DD%205.1.png",
+      "https://raw.githubusercontent.com/fryxxie/my-beq-images/main/movies/O/One%20Piece%20Film_%20Strong%20World%20%282010%29%20DD%205.1%20heatmap.png"
+    ],
+    "digest": "0fd3c5b55dd1999cfe774949a25bf772d463895856bd34749a7dd9e66d7548e9",
+    "created_at": 1798513951,
+    "updated_at": 1798513951
+  },
+  {
     "title": "Promare",
     "year": "2019",
     "audioTypes": [
